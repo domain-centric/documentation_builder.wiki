@@ -1,6 +1,6 @@
-[//]: # (This file was generated from: doc/template/07-Getting-Started.mdt using the documentation_builder package on: 2021-09-16 08:56:00.116937.)
+[//]: # (This file was generated from: doc/template/08-Getting-Started.mdt using the documentation_builder package on: 2021-09-16 10:23:42.246684.)
 - Read the [Wiki documentation](https://github.com/efficientyboosters/documentation_builder/wiki)
 - [Install the documentation_builder package](https://pub.dev/packages/documentation_builder/install) in your project
 - Create 'doc/template' directories in the root of your project
-- [Create markdown template files](https://github.com/efficientyboosters/documentation_builder/wiki/02-Markdown-Template-Files) in the "doc/template" directory ([see examples](https://github.com/efficientyboosters/documentation_builder/wiki/06-Examples))
+- [Create markdown template files](https://github.com/efficientyboosters/documentation_builder/wiki/02-Markdown-Template-Files) in the "doc/template" directory ([06-Examples.mdt title='see examples'])
 - [Generate the documentation files](https://github.com/efficientyboosters/documentation_builder/wiki/05-Generating-Documentation-Files)

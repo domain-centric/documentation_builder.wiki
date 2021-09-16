@@ -1,7 +1,7 @@
-[//]: # (This file was generated from: doc/template/04-Links.mdt using the documentation_builder package on: 2021-09-16 08:56:00.117932.)
+[//]: # (This file was generated from: doc/template/04-Links.mdt using the documentation_builder package on: 2021-09-16 10:23:42.244691.)
 <a id='lib-parser-link-parser-dart-link'></a>You can refer to other parts of the documentation using [Link](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#lib-parser-link-parser-dart-link)s.
 [Link](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#lib-parser-link-parser-dart-link)s:
-- are references between square brackets [] in [MarkdownTemplateFile](https://github.com/efficientyboosters/documentation_builder/wiki/02-Markdown-Template-Files#lib-builder-template-builder-dart-markdowntemplatefile)s, e.g.: [MyClass&rsqb;
+- are references between square brackets [] in [MarkdownTemplateFile]s, e.g.: [MyClass&rsqb;
 - can have optional or required attributes, e.g.: [MyClass title='Link to my class'&rsqb;
 
 The [DocumentationBuilder](https://github.com/efficientyboosters/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) will try to convert these to hyperlinks that point to an existing http uri.
@@ -72,9 +72,9 @@ You can use the optional title attribute, e.g.:
 
 <a id='markdown-file-links'></a>
 ## Markdown file links
-A [MarkdownFileLink] links point to an other [GeneratedMarkdownFile](https://github.com/efficientyboosters/documentation_builder/wiki/02-Markdown-Template-Files#lib-builder-template-builder-dart-generatedmarkdownfile).
+A [MarkdownFileLink](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#markdown-file-links) links point to an other [GeneratedMarkdownFile].
 
-The [DocumentationBuilder](https://github.com/efficientyboosters/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) will try to find this [GeneratedMarkdownFile](https://github.com/efficientyboosters/documentation_builder/wiki/02-Markdown-Template-Files#lib-builder-template-builder-dart-generatedmarkdownfile) and
+The [DocumentationBuilder](https://github.com/efficientyboosters/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) will try to find this [GeneratedMarkdownFile] and
 replace the link to a hyperlink with an absolute Url.
 
 You can use :

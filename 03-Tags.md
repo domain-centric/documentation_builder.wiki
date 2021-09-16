@@ -1,8 +1,8 @@
-[//]: # (This file was generated from: doc/template/03-Tags.mdt using the documentation_builder package on: 2021-09-16 08:56:00.114944.)
+[//]: # (This file was generated from: doc/template/03-Tags.mdt using the documentation_builder package on: 2021-09-16 10:23:42.243694.)
 <a id='lib-parser-tag-parser-dart-tag'></a>[Tag](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#lib-parser-tag-parser-dart-tag)s are specific texts in [MarkdownTemplate]s that are replaced by the
  [DocumentationBuilder](https://github.com/efficientyboosters/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) with other information
  (e.g. by an imported Dart Documentation Comment) before the
- [GeneratedMarkdownFile](https://github.com/efficientyboosters/documentation_builder/wiki/02-Markdown-Template-Files#lib-builder-template-builder-dart-generatedmarkdownfile) is written.
+ [GeneratedMarkdownFile] is written.
 
 [Tag](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#lib-parser-tag-parser-dart-tag)s:
 - are surrounded by curly brackets: {}
@@ -16,7 +16,22 @@
 [Tag](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#lib-parser-tag-parser-dart-tag)s can contain [Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#tag-attributes)s. These contain additional information for the [Tag](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#lib-parser-tag-parser-dart-tag).
 [Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#tag-attributes)s can be mandatory or optional.
 
-The following paragraphs will explain the format of different path [Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#tag-attributes)s:
+The following paragraphs describe common attribute values:
+
+<a id='titles'></a>
+### Titles
+You can specify a title with a [TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#titles).
+[TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#titles)s are often optional.
+
+You can precede the title with a number of hashes #: to indicate the title level, e.g.:
+- #=chapter
+- ##=paragraph
+- ###=sub paragraph
+
+[TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#titles) example: title='## My Title'
+
+A [TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#titles)s can be referenced in the documentation, e.g. with a [MarkdownFileLink](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#markdown-file-links) or [DartCodeLink](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#dart-code-links)
+
 
 <a id='project-file-path'></a>
 ### Project File Path
@@ -98,11 +113,9 @@ The following paragraphs will explain the different tags:
 - **{ImportFile file:'OtherTemplateFile.mdt' title='## Other Template File'&rcub;**
 - Imports another text file or markdown file.
 - Attributes:
-  - path= (required) A [ProjectFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#project-file-path) to a file name inside the markdown
-    directory that needs to be imported. This may be any type of text file (e.g. .mdt file).
-  - title= (optional) title. You can precede the title with a number of #
-    to indicate the title level (#=chapter, ##=paragraph, ###=sub paragraph).
-    A title can be referenced in the documentation with a [Link](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#lib-parser-link-parser-dart-link)
+  - path= (required) A [ProjectFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#project-file-path) to a file that needs to be imported.
+    This may be any type of text file (e.g. .mdt file).
+  - title= (optional) See [TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#titles)
 
 
 <a id='import-code-tag'></a>
@@ -111,7 +124,7 @@ The following paragraphs will explain the different tags:
 - Imports a (none Dart) code file.
 - Attributes:
   - path= (required) A [ProjectFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#project-file-path) a file path that needs to be imported as a (none Dart) code example. See also [ImportDartCodeTag](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#import-dart-code-tag) to import Dart code
-  - title= (optional) title. You can precede the title with a number of # to indicate the title level (#=chapter, ##=paragraph, ###=sub paragraph). A title can be referenced in the documentation with a [Link](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#lib-parser-link-parser-dart-link)
+  - title= (optional) See [TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#titles)
 
 
 <a id='import-dart-code-tag'></a>
@@ -120,14 +133,14 @@ The following paragraphs will explain the different tags:
 - Imports a (none Dart) code file.
 - Attributes:
   - path= (required) A [DartFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-file-path) to be imported as a Dart code example. See also [ImportCodeTag](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#import-code-tag) to import none Dart code.
-  - title= (optional) title. You can precede the title with a number of # to indicate the title level (#=chapter, ##=paragraph, ###=sub paragraph). A title can be referenced in the documentation with a [Link](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#lib-parser-link-parser-dart-link)
+  - title= (optional) See [TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#titles)
 
 
 <a id='import-dart-documentation-comments-tag'></a>
 ### Import Dart Documentation Comments Tag
 - **{ImportDartDoc path='lib\my_lib.dart|MyClass' title='## My Class'&rcub;**
-- Imports Dart documentation comments from a library member in a dart file.
+- Imports Dart documentation comments from a library member of a dart file.
 - Attributes:
   - path= (required) A [DartCodePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-code-path) to be imported Dart comments.
-  - title= (optional) title. You can precede the title with a number of # to indicate the title level (#=chapter, ##=paragraph, ###=sub paragraph). A title can be referenced in the documentation with a [Link](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#lib-parser-link-parser-dart-link)
+  - title= (optional) See [TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#titles)
 
