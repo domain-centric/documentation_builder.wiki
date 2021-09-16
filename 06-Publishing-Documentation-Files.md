@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/06-Publishing-Documentation-Files.mdt using the documentation_builder package on: 2021-09-16 11:52:49.311273.)
+[//]: # (This file was generated from: doc/template/06-Publishing-Documentation-Files.mdt using the documentation_builder package on: 2021-09-16 12:12:48.006997.)
 You need to publish the [GeneratedMarkdownFile](https://github.com/efficientyboosters/documentation_builder/wiki/02-Markdown-Template-Files#lib-builder-template-builder-dart-generatedmarkdownfile)s to make them available for reading on web pages.
 The following paragraphs will explain how.
 
@@ -10,7 +10,7 @@ The following paragraphs will explain how.
 ## Cloning Wiki pages
 Before you can publish the Wiki files to [GitHub](https://github.com), you must first clone the Wiki pages into your local project. You only have to do this the first time:
 - Create a Wiki page on your github project:
-  - Open in browser: ```https://github.com/<user name>/<repository name>/Wiki```
+  - Open in browser: ```https://github.com/<user_name>/<repository_name>/Wiki```
   - Click New Page button
   - Edit page (add some dummy title and text)
   - Click Save page
@@ -26,7 +26,7 @@ You can now generate the documentation files (see...). The Wiki pages will be st
 You can push newly generated Wiki pages to GitHub:
   - Open the command Line
   - Go into the doc/<project_name>.Wiki directory
-  - Enter command:
-    - ```git add &ast;.&ast;```
+  - Enter commands:
+    - ```git add .```
     - ```git commit -m "Generated on:<date time>"```
     - ```git push (a pop up page may appear for authorisation)```
