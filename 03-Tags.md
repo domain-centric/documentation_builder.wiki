@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/03-Tags.mdt using the documentation_builder package on: 2021-09-16 12:12:48.004006.)
+[//]: # (This file was generated from: doc/template/03-Tags.mdt using the documentation_builder package on: 2021-09-17 16:00:37.333188.)
 <a id='lib-parser-tag-parser-dart-tag'></a>[Tag](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#lib-parser-tag-parser-dart-tag)s are specific texts in [MarkdownTemplate]s that are replaced by the
  [DocumentationBuilder](https://github.com/efficientyboosters/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) with other information
  (e.g. by an imported Dart Documentation Comment) before the
@@ -142,5 +142,13 @@ The following paragraphs will explain the different tags:
 - Imports Dart documentation comments from a library member of a dart file.
 - Attributes:
   - path= (required) A [DartCodePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-code-path) to be imported Dart comments.
+  - title= (optional) See [TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#titles)
+
+
+<a id='table-of-contents-tag'></a>
+### Table Of Contents Tag
+- **{TableOfContents title='## Table of contents example'&rcub;**
+- Creates a table of contents.
+- Attributes:
   - title= (optional) See [TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#titles)
 

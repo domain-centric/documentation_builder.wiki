@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/04-Links.mdt using the documentation_builder package on: 2021-09-16 12:12:48.004006.)
+[//]: # (This file was generated from: doc/template/04-Links.mdt using the documentation_builder package on: 2021-09-17 16:00:37.334186.)
 <a id='lib-parser-link-parser-dart-link'></a>You can refer to other parts of the documentation using [Link](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#lib-parser-link-parser-dart-link)s.
 [Link](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#lib-parser-link-parser-dart-link)s:
 - are references between square brackets [] in [MarkdownTemplateFile](https://github.com/efficientyboosters/documentation_builder/wiki/02-Markdown-Template-Files#lib-builder-template-builder-dart-markdowntemplatefile)s, e.g.: [MyClass&rsqb;
@@ -11,7 +11,8 @@ The [Link](https://github.com/efficientyboosters/documentation_builder/wiki/04-L
 <a id='hyperlink'></a>
 ## Hyperlink
 A complete Hyperlink in Markdown is a text between square brackets []
-followed by a [Uri] between parentheses (),
+followed by a Uri between parentheses (),
+
 e.g.: [Search the webt&rsqb;(https://google.com)
 
 
@@ -21,12 +22,12 @@ e.g.: [Search the webt&rsqb;(https://google.com)
 current project (assuming it is stored on GitHub).
 
 You can use the following MarkDown:
-[GitHub&rsqb;
-[GitHubWiki&rsqb;
-[GitHubMilestones&rsqb;
-[GitHubReleases&rsqb;
-[GitHubPullRequests&rsqb;
-[GitHubRaw&rsqb;
+- [GitHub&rsqb;
+- [GitHubWiki&rsqb;
+- [GitHubMilestones&rsqb;
+- [GitHubReleases&rsqb;
+- [GitHubPullRequests&rsqb;
+- [GitHubRaw&rsqb;
 
 You can the following optional attributes:
 - suffix: A path suffix e.g. [Github suffix='wiki'&rsqb; is the same as [GithubWiki&rsqb;
@@ -39,13 +40,13 @@ You can the following optional attributes:
 current project (assuming it is published on PubDev).
 
 You can use the following MarkDown:
-[PubDev&rsqb;
-[PubDevChangeLog&rsqb;
-[PubDevVersions&rsqb;
-[PubDevExample&rsqb;
-[PubDevInstall&rsqb;
-[PubDevScore&rsqb;
-[PubDevLicense&rsqb;
+- [PubDev&rsqb;
+- [PubDevChangeLog&rsqb;
+- [PubDevVersions&rsqb;
+- [PubDevExample&rsqb;
+- [PubDevInstall&rsqb;
+- [PubDevScore&rsqb;
+- [PubDevLicense&rsqb;
 
 You can the following optional attributes:
 - suffix: A path suffix e.g. [PubDev suffix='example'&rsqb; is the same as [PubDevExample&rsqb;
