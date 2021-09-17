@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/02-Markdown-Template-Files.mdt using the documentation_builder package on: 2021-09-17 16:00:37.332332.)
+[//]: # (This file was generated from: doc/template/02-Markdown-Template-Files.mdt using the documentation_builder package on: 2021-09-17 16:11:52.931099.)
 <a id='lib-builder-template-builder-dart-markdowntemplatefile'></a>[MarkdownTemplateFile](https://github.com/efficientyboosters/documentation_builder/wiki/02-Markdown-Template-Files#lib-builder-template-builder-dart-markdowntemplatefile)s are files with a .mdt extension that can contain:
 - [Markdown](https://www.markdownguide.org/cheat-sheet/) text
 - [Tag](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#lib-parser-tag-parser-dart-tag)s
@@ -13,7 +13,7 @@ by the [DocumentationBuilder](https://github.com/efficientyboosters/documentatio
 
 
 <a id='readme-template-file'></a>
-## README template file
+# README template file
 A README.md file is typically the first item a visitor will see when visiting
 your package on https://pub.dev or visiting your code on https://github.com.
 
@@ -28,7 +28,7 @@ to create or override the README.md file in the root of your dart project.
 
 
 <a id='changelog-template-file'></a>
-## CHANGELOG template file
+# CHANGELOG template file
 A CHANGELOG.md is a log or record of all notable changes made to a project.
 To support tools that parse CHANGELOG.md, use the following format:
 - Each version has its own section with a heading.
@@ -43,7 +43,7 @@ versions assuming you are using GitHub and mark very version as a milestone
 
 
 <a id='wiki-template-files'></a>
-## Wiki template files
+# Wiki template files
 Project's that are stored in [Github](https://github.com/) can have wiki pages.
 [Github](https://github.com/) wiki pages are [WikiFile](https://github.com/efficientyboosters/documentation_builder/wiki/02-Markdown-Template-Files#wiki-template-files)s.
 See [Github Wiki pages](TODO%20Add%20link) for more information.
@@ -58,7 +58,7 @@ This directory is a clone of the [GitHub wiki repository](https://docs.github.co
 
 
 <a id='example-template-file'></a>
-## example template file
+# example template file
 Your Dart/Flutter project can have an example.md file
 A example.mdt is a [MarkdownTemplateFile](https://github.com/efficientyboosters/documentation_builder/wiki/02-Markdown-Template-Files#lib-builder-template-builder-dart-markdowntemplatefile) that is used by the
 [DocumentationBuilder](https://github.com/efficientyboosters/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) to create or override the example.md file in the
