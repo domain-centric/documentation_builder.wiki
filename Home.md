@@ -2,11 +2,13 @@
 <a id='table-of-contents'></a>
 # Table of contents
 **[01 Documentation Builder](https://github.com/efficientyboosters/documentation_builder/wiki/01-Documentation-Builder)**
+
 **[02 Markdown Template Files](https://github.com/efficientyboosters/documentation_builder/wiki/02-Markdown-Template-Files)**
 - [README template file](https://github.com/efficientyboosters/documentation_builder/wiki/02-Markdown-Template-Files#readme-template-file)
 - [CHANGELOG template file](https://github.com/efficientyboosters/documentation_builder/wiki/02-Markdown-Template-Files#changelog-template-file)
 - [Wiki template files](https://github.com/efficientyboosters/documentation_builder/wiki/02-Markdown-Template-Files#wiki-template-files)
 - [example template file](https://github.com/efficientyboosters/documentation_builder/wiki/02-Markdown-Template-Files#example-template-file)
+
 **[03 Tags](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags)**
   - [Tag Attributes](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#tag-attributes)
     - [Titles](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#titles)
