@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2021-09-21 09:11:58.009678.)
+[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2021-09-22 19:18:41.546207.)
 <a id='table-of-contents'></a>
 # Table of contents
 
@@ -15,11 +15,11 @@
 **[03 Tags](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags)**
 
   - [Tag Attributes](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#tag-attributes)
-    - [Titles](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#titles)
-    - [Project File Path](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#project-file-path)
-    - [Dart Code Path](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-code-path)
-    - [Dart File Path](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-file-path)
-    - [Dart Member Path](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-member-path)
+    - [Title Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#title-attribute)
+    - [Project File Path Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#project-file-path-attribute)
+    - [Dart Code Path Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-code-path-attribute)
+    - [Dart File Path Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-file-path-attribute)
+    - [Dart Member Path Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-member-path-attribute)
     - [Import File Tag](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#import-file-tag)
     - [Import Code Tag](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#import-code-tag)
     - [Import Dart Code Tag](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#import-dart-code-tag)
@@ -28,6 +28,8 @@
 
 **[04 Links](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links)**
 
+    - [Project File Path Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#project-file-path-attribute)
+    - [Title Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#title-attribute)
   - [Hyperlink](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#hyperlink)
   - [GitHub project links](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#github-project-links)
   - [PubDev project links](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#pubdev-project-links)

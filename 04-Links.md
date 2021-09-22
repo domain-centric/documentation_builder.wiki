@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/04-Links.mdt using the documentation_builder package on: 2021-09-21 09:11:58.003693.)
+[//]: # (This file was generated from: doc/template/04-Links.mdt using the documentation_builder package on: 2021-09-22 19:18:41.542219.)
 <a id='lib-parser-link-parser-dart-link'></a>You can refer to other parts of the documentation using [Link](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#lib-parser-link-parser-dart-link)s.
 [Link](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#lib-parser-link-parser-dart-link)s:
 - are references between square brackets [] in [TemplateFile](https://github.com/efficientyboosters/documentation_builder/wiki/02-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile)s, e.g.: [MyClass&rsqb;
@@ -7,6 +7,33 @@
 The [DocumentationBuilder](https://github.com/efficientyboosters/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) will try to convert these to hyperlinks that point to an existing http uri.
 The [Link](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#lib-parser-link-parser-dart-link) will not be replaced to a hyperlink when the uri does not exits.
 
+
+## Link Attributes
+
+<a id='project-file-path-attribute'></a>
+### Project File Path Attribute
+[UriSuffixPath](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#project-file-path-attribute) is a path that can be appended to a http [Uri]
+It may only use valid [Uri] characters
+
+Example: documentation_builder/issues?q=is%3Aissue+is%3Aclosed
+
+
+<a id='title-attribute'></a>
+### Title Attribute
+You can specify a title with a [TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#title-attribute).
+[TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#title-attribute)s are often optional.
+
+You can precede the title with a number of hashes #: to indicate the title level, e.g.:
+- #=chapter
+- ##=paragraph
+- ###=sub paragraph
+
+[TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#title-attribute) example: title='## My Title'
+
+A [TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#title-attribute)s can be referenced in the documentation, e.g. with a [MarkdownFileLink](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#markdown-file-links) or [DartCodeLink](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#dart-code-links)
+
+
+## Link types
 
 <a id='hyperlink'></a>
 ## Hyperlink
@@ -81,7 +108,7 @@ replace the link to a hyperlink with an absolute Url.
 You can use :
 - the template name e.g.: [README.mdt&rsqb;
 - the output name e.g.: [README.md&rsqb;
-- the [ProjectFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#project-file-path), e.g.: [doc/template/README.md&rsqb;
+- the [ProjectFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#project-file-path-attribute), e.g.: [doc/template/README.md&rsqb;
 - an optional optional title attribute, e.g.:
 [README.mdt title='About this project'&rsqb;
 
@@ -113,7 +140,7 @@ These library members can be referred to in [MarkdownPage]'s using brackets. e.g
   - [MyExtension.get.myField]
   - [MyExtension.set.myField]
   - [MyExtension.myMethod]
-You can also include the library name or the full [DartFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-file-path) in case a project uses same member names in different libraries, e.g.:
+You can also include the library name or the full [DartFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-file-path-attribute) in case a project uses same member names in different libraries, e.g.:
 - [my_lib.dart|myConstant]
 - [lib/my_lib.dart|myFunction]
 
