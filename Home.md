@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2021-09-22 19:18:41.546207.)
+[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2021-09-24 23:23:26.950161.)
 <a id='table-of-contents'></a>
 # Table of contents
 
@@ -24,18 +24,18 @@
     - [Import Code Tag](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#import-code-tag)
     - [Import Dart Code Tag](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#import-dart-code-tag)
     - [Import Dart Documentation Comments Tag](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#import-dart-documentation-comments-tag)
-    - [Table Of Contents Tag](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#table-of-contents-tag)
+    - [Table Of Conte nts Tag](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#table-of-contents-tag)
 
 **[04 Links](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links)**
 
-    - [Project File Path Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#project-file-path-attribute)
+    - [Uri Suffix Path Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#uri-suffix-path-attribute)
     - [Title Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#title-attribute)
-  - [Hyperlink](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#hyperlink)
-  - [GitHub project links](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#github-project-links)
-  - [PubDev project links](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#pubdev-project-links)
-  - [PubDev package links](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#pubdev-package-links)
-  - [Markdown file links](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#markdown-file-links)
-  - [Dart code links](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#dart-code-links)
+    - [Hyperlink](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#hyperlink)
+    - [GitHub project links](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#github-project-links)
+    - [PubDev project links](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#pubdev-project-links)
+    - [PubDev package links](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#pubdev-package-links)
+    - [Markdown file links](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#markdown-file-links)
+    - [Dart code links](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#dart-code-links)
 
 **[05 Generating Documentation Files](https://github.com/efficientyboosters/documentation_builder/wiki/05-Generating-Documentation-Files)**
 

@@ -1,9 +1,9 @@
-[//]: # (This file was generated from: doc/template/06-Publishing-Documentation-Files.mdt using the documentation_builder package on: 2021-09-22 19:18:41.543214.)
+[//]: # (This file was generated from: doc/template/06-Publishing-Documentation-Files.mdt using the documentation_builder package on: 2021-09-24 23:23:26.943629.)
 You need to publish the [GeneratedMarkdownFile]s to make them available for reading on web pages.
 The following paragraphs will explain how.
 
 ## Publishing none Wiki pages
-[MarkDownFile]s that are not [WikiFile](https://github.com/efficientyboosters/documentation_builder/wiki/02-Markdown-Template-Files#wiki-template-files)s are published:
+[MarkDownFile]s that are not [WikiFile]s are published:
 - on https://github.com: by committing and pushing the files to [GitHub](https://github.com) using ```git commit``` and ```git push``` commands
 - on https://pub.dev: by publishing your project to [PubDev](https://pub.dev) using ```dart pub publish``` or ```flutter pub publish``` commands
 
