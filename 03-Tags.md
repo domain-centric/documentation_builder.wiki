@@ -1,56 +1,56 @@
-[//]: # (This file was generated from: doc/template/03-Tags.mdt using the documentation_builder package on: 2021-09-24 23:23:26.935443.)
-<a id='lib-parser-tag-parser-dart-tag'></a>[Tag]s are specific texts in [Template]s that are replaced by the
- [DocumentationBuilder] with other information
+[//]: # (This file was generated from: doc/template/03-Tags.mdt using the documentation_builder package on: 2021-10-02 15:45:22.516218.)
+<a id='lib-parser-tag-parser-dart-tag'></a>[Tag](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#lib-parser-tag-parser-dart-tag)s are specific texts in [Template]s that are replaced by the
+ [DocumentationBuilder](https://github.com/efficientyboosters/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) with other information
  (e.g. by an imported Dart Documentation Comment) before the
- [GeneratedFile] is written.
+ [GeneratedFile](https://github.com/efficientyboosters/documentation_builder/wiki/02-Markdown-Template-Files#lib-builder-template-builder-dart-generatedfile) is written.
 
-[Tag]s:
+[Tag](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#lib-parser-tag-parser-dart-tag)s:
 - are surrounded by curly brackets: {}
 - start with a name: e.g.  {ImportFile&rcub;
-- may have [Attribute]s after the name:
+- may have [Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#title-attribute)s after the name:
   e.g. {ImportFile path='OtherTemplateFile.mdt' title='## Other Template File'&rcub;
 
 
 <a id='tag-attributes'></a>
 ## Tag Attributes
-[Tag]s can contain [Attribute]s. These contain additional information for the [Tag].
-[Attribute]s can be mandatory or optional.
+[Tag](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#lib-parser-tag-parser-dart-tag)s can contain [Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#title-attribute)s. These contain additional information for the [Tag](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#lib-parser-tag-parser-dart-tag).
+[Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#title-attribute)s can be mandatory or optional.
 
 The following paragraphs describe common attributes:
 
 <a id='title-attribute'></a>
 ### Title Attribute
-You can specify a title with a [TitleAttribute].
-[TitleAttribute]s are often optional.
+You can specify a title with a [TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#title-attribute).
+[TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#title-attribute)s are often optional.
 
 You can precede the title with a number of hashes #: to indicate the title level, e.g.:
 - #=chapter
 - ##=paragraph
 - ###=sub paragraph
 
-[TitleAttribute] example: title='## My Title'
+[TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#title-attribute) example: title='## My Title'
 
-A [TitleAttribute]s can be referenced in the documentation, e.g. with a [MarkdownFileLink] or [DartCodeLink]
+A [TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#title-attribute)s can be referenced in the documentation, e.g. with a [MarkdownFileLink](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#markdown-file-links) or [DartCodeLink](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#dart-code-links)
 
 
 <a id='project-file-path-attribute'></a>
 ### Project File Path Attribute
-A [ProjectFilePath] is a reference to a file in your source project
-- The [ProjectFilePath] is always relative to root directory of the project directory.
-- The [ProjectFilePath] will always be within the project directory, that is they will never contain "../".
-- The [ProjectFilePath] always uses forward slashes as path separators, regardless of the host platform (also for Windows).
+A [ProjectFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#project-file-path-attribute) is a reference to a file in your source project
+- The [ProjectFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#project-file-path-attribute) is always relative to root directory of the project directory.
+- The [ProjectFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#project-file-path-attribute) will always be within the project directory, that is they will never contain "../".
+- The [ProjectFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#project-file-path-attribute) always uses forward slashes as path separators, regardless of the host platform (also for Windows).
 
 Example: doc/wiki/Home.md
 
 
 <a id='dart-code-path-attribute'></a>
 ### Dart Code Path Attribute
-A [DartCodePath] is a reference to a piece of your Dart source code.
+A [DartCodePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-code-path-attribute) is a reference to a piece of your Dart source code.
 This could be anything from a whole dart file to one of its members.
-Format: <[DartFilePath]>|<[DartMemberPath]>
-- <[DartFilePath]> (required) is a [DartFilePath] to a Dart file without dart extension, e.g. lib/my_library.dart
-- |: the <[DartFilePath]> and <[DartMemberPath]> are separated with a vertical bar | when there is a [DartMemberPath].
-- <[DartMemberPath]> (optional) is a dot separated path to the member inside the Dart file, e.g.
+Format: <[DartFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-file-path-attribute)>|<[DartMemberPath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-member-path-attribute)>
+- <[DartFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-file-path-attribute)> (required) is a [DartFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-file-path-attribute) to a Dart file without dart extension, e.g. lib/my_library.dart
+- |: the <[DartFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-file-path-attribute)> and <[DartMemberPath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-member-path-attribute)> are separated with a vertical bar | when there is a [DartMemberPath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-member-path-attribute).
+- <[DartMemberPath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-member-path-attribute)> (optional) is a dot separated path to the member inside the Dart file, e.g.
   - .constantName
   - .functionName
   - .EnumName (optionally followed by a dot and a enum value)
@@ -77,7 +77,7 @@ Examples:
 
 <a id='dart-file-path-attribute'></a>
 ### Dart File Path Attribute
-A [DartFilePath] is a [ProjectFilePath] to a dart file.
+A [DartFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-file-path-attribute) is a [ProjectFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#project-file-path-attribute) to a dart file.
 It must end with a '.dart' extension.
 
 Example: lib/my_library.dart
@@ -85,8 +85,8 @@ Example: lib/my_library.dart
 
 <a id='dart-member-path-attribute'></a>
 ### Dart Member Path Attribute
-A [DartMemberPath] is a dot separated path to a member inside the Dart file.
-It is a part of a [DartCodePath].
+A [DartMemberPath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-member-path-attribute) is a dot separated path to a member inside the Dart file.
+It is a part of a [DartCodePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-code-path-attribute).
 
 Examples:
 - myConstant
@@ -103,10 +103,12 @@ Examples:
 - MyExtension.myFieldName.get
 - MyExtension.myFieldName.set
 - MyExtension.myMethod
+<a id='tag-types'></a>
 
 
 
 ## Tag types
+
 The following paragraphs will explain the different tags:
 
 <a id='import-file-tag'></a>
@@ -114,9 +116,9 @@ The following paragraphs will explain the different tags:
 - **{ImportFile file:'OtherTemplateFile.mdt' title='## Other Template File'&rcub;**
 - Imports another text file or markdown file.
 - Attributes:
-  - path= (required) A [ProjectFilePath] to a file that needs to be imported.
+  - path= (required) A [ProjectFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#project-file-path-attribute) to a file that needs to be imported.
     This may be any type of text file (e.g. .mdt file).
-  - title= (optional) See [TitleAttribute]
+  - title= (optional) See [TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#title-attribute)
 
 
 <a id='import-code-tag'></a>
@@ -124,8 +126,8 @@ The following paragraphs will explain the different tags:
 - **{ImportCodeTag file:'file_to_import.txt' title='## Code example'&rcub;**
 - Imports a (none Dart) code file.
 - Attributes:
-  - path= (required) A [ProjectFilePath] a file path that needs to be imported as a (none Dart) code example. See also [ImportDartCodeTag] to import Dart code
-  - title= (optional) See [TitleAttribute]
+  - path= (required) A [ProjectFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#project-file-path-attribute) a file path that needs to be imported as a (none Dart) code example. See also [ImportDartCodeTag](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#import-dart-code-tag) to import Dart code
+  - title= (optional) See [TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#title-attribute)
 
 
 <a id='import-dart-code-tag'></a>
@@ -133,8 +135,8 @@ The following paragraphs will explain the different tags:
 - **{ImportDartCodeTag file:'file_to_import.dart' title='## Dart code example'&rcub;**
 - Imports a (none Dart) code file.
 - Attributes:
-  - path= (required) A [DartFilePath] to be imported as a Dart code example. See also [ImportCodeTag] to import none Dart code.
-  - title= (optional) See [TitleAttribute]
+  - path= (required) A [DartFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-file-path-attribute) to be imported as a Dart code example. See also [ImportCodeTag](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#import-code-tag) to import none Dart code.
+  - title= (optional) See [TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#title-attribute)
 
 
 <a id='import-dart-documentation-comments-tag'></a>
@@ -142,8 +144,8 @@ The following paragraphs will explain the different tags:
 - **{ImportDartDoc path='lib\my_lib.dart|MyClass' title='## My Class'&rcub;**
 - Imports Dart documentation comments from a library member of a dart file.
 - Attributes:
-  - path= (required) A [DartCodePath] to be imported Dart comments.
-  - title= (optional) See [TitleAttribute]
+  - path= (required) A [DartCodePath](https://github.com/efficientyboosters/documentation_builder/wiki/03-Tags#dart-code-path-attribute) to be imported Dart comments.
+  - title= (optional) See [TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#title-attribute)
 
 
 <a id='table-of-contents-tag'></a>
@@ -151,5 +153,5 @@ The following paragraphs will explain the different tags:
 - **{TableOfContents title='## Table of contents example'&rcub;**
 - Creates a table of contents.
 - Attributes:
-  - title= (optional) See [TitleAttribute]
+  - title= (optional) See [TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Links#title-attribute)
 
