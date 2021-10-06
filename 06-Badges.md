@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/06-Badges.mdt using the documentation_builder package on: 2021-10-06 08:54:20.536848.)
+[//]: # (This file was generated from: doc/template/06-Badges.mdt using the documentation_builder package on: 2021-10-06 20:31:48.007873.)
 <a id='lib-parser-badge-parser-dart-badge'></a>[Badge]s are images with text that inform the user on the technology used in a project and other relevant information such as links to
 - code repository
 - project licence
@@ -88,8 +88,9 @@ It is a Uri that points to a web site page.
 
 <a id='custombadge'></a>
 ### CustomBadge
-- **[CustomBadge TODO  &rsqb;**
-- Creates a [CustomBadge] that is defined with customizable [Attribute]s.
+- **[CustomBadge  tooltip='GitHub License' label='license' message='MIT' link='https://github.com/efficientyboosters/documentation_builder/blob/main/LICENSE'  &rsqb;**
+- Creates a CustomBadge that is defined with customizable [Attribute]s.
+- E.g.: [![GitHub License](https://img.shields.io//badge/license-MIT-informational)](https://github.com/efficientyboosters/documentation_builder/blob/main/LICENSE)
 - Attributes:
   - optional [ToolTipAttribute]
   - required [LabelAttribute]

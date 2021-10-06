@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/05-Links.mdt using the documentation_builder package on: 2021-10-06 08:54:20.535857.)
+[//]: # (This file was generated from: doc/template/05-Links.mdt using the documentation_builder package on: 2021-10-06 20:31:48.006880.)
 <a id='lib-parser-link-parser-dart-link'></a>You can refer to other parts of the documentation using [Link](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#lib-parser-link-parser-dart-link)s.
 [Link](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#lib-parser-link-parser-dart-link)s:
 - are references between square brackets [] in [TemplateFile](https://github.com/efficientyboosters/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile)s, e.g.: [MyClass&rsqb;
@@ -104,19 +104,19 @@ You can use the optional title attribute, e.g.:
 
 <a id='markdown-file-links'></a>
 ### Markdown file links
-A [MarkdownFileLink](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#markdown-file-links) links point to an other [GeneratedFile](https://github.com/efficientyboosters/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-generatedfile).
+A [MarkdownFileLink] links point to an other [GeneratedFile].
 
-The [DocumentationBuilder](https://github.com/efficientyboosters/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) will try to find this [GeneratedFile](https://github.com/efficientyboosters/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-generatedfile) and
+The [DocumentationBuilder] will try to find this [GeneratedFile] and
 replace the link to a hyperlink with an absolute Url.
 
 You can use :
 - the template name e.g.: [README.mdt&rsqb;
 - the output name e.g.: [README.md&rsqb;
-- the [ProjectFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/04-Tags#project-file-path-attribute), e.g.: [doc/template/README.md&rsqb;
+- the [ProjectFilePath], e.g.: [doc/template/README.md&rsqb;
 - an optional optional title attribute, e.g.:
 [README.mdt title='About this project'&rsqb;
 
-Note that the [DocumentationBuilder](https://github.com/efficientyboosters/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) ignores letter casing.
+Note that the [DocumentationBuilder] ignores letter casing.
 
 
 <a id='dart-code-links'></a>
