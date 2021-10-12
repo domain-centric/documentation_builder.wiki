@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/05-Links.mdt using the documentation_builder package on: 2021-10-08 15:57:08.124734.)
+[//]: # (This file was generated from: doc/template/05-Links.mdt using the documentation_builder package on: 2021-10-12 21:03:20.196548.)
 <a id='lib-parser-link-parser-dart-link'></a>You can refer to other parts of the documentation using [Link](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#lib-parser-link-parser-dart-link)s.
 [Link](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#lib-parser-link-parser-dart-link)s:
 - are references between square brackets [] in [TemplateFile](https://github.com/efficientyboosters/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile)s, e.g.: [MyClass&rsqb;
