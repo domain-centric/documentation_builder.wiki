@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/06-Badges.mdt using the documentation_builder package on: 2021-10-13 19:13:13.276852.)
+[//]: # (This file was generated from: doc/template/06-Badges.mdt using the documentation_builder package on: 2021-10-13 20:36:45.860607.)
 <a id='lib-parser-badge-parser-dart-badge'></a>[Badge](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#lib-parser-badge-parser-dart-badge)s are images with text that inform the user on the technology used in a project and other relevant information such as links to
 - code repository
 - project licence
@@ -89,7 +89,7 @@ It is a Uri that points to a web site page.
 <a id='custombadge'></a>
 ### CustomBadge
 - **[CustomBadge  tooltip='GitHub License' label='license' message='MIT' link='https://github.com/efficientyboosters/documentation_builder/blob/main/LICENSE'  &rsqb;**
-- Creates a CustomBadge that is defined with customizable [Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Tags#tag-attributes)s.
+- Creates a [CustomBadge](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#custombadge) that is defined with customizable [Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Tags#tag-attributes)s.
 - E.g.: [![GitHub License](https://img.shields.io//badge/license-MIT-informational)](https://github.com/efficientyboosters/documentation_builder/blob/main/LICENSE)
 - Attributes:
   - optional [ToolTipAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#tool-tip-attribute)
@@ -97,3 +97,14 @@ It is a Uri that points to a web site page.
   - required [MessageAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#message-attribute)
   - optional [ColorAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#color-attribute)
   - required [LinkAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#link-attribute)
+
+
+<a id='pubpackagebadge'></a>
+### PubPackageBadge
+- **[PubPackageBadge&rsqb;**
+- Creates a [PubPackageBadge](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#pubpackagebadge) that is defined with customizable [Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Tags#tag-attributes)s.
+- E.g.: [![GitHub License](https://img.shields.io//badge/license-MIT-informational)](https://github.com/efficientyboosters/documentation_builder/blob/main/LICENSE)
+- Attributes:
+  - optional [ToolTipAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#tool-tip-attribute)
+
+
