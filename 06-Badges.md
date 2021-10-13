@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/06-Badges.mdt using the documentation_builder package on: 2021-10-12 21:03:20.197546.)
+[//]: # (This file was generated from: doc/template/06-Badges.mdt using the documentation_builder package on: 2021-10-13 19:13:13.276852.)
 <a id='lib-parser-badge-parser-dart-badge'></a>[Badge](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#lib-parser-badge-parser-dart-badge)s are images with text that inform the user on the technology used in a project and other relevant information such as links to
 - code repository
 - project licence
@@ -8,10 +8,10 @@
 
 There are different types of badges. [Badge](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#lib-parser-badge-parser-dart-badge)s in [TemplateFile](https://github.com/efficientyboosters/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile)s :
 - are surrounded by square brackets: []
-- start with a name: e.g.  [Badge &rsqb;
+- start with a ! and a name: e.g.  [!CustomBadge &rsqb;
 - may have [Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Tags#tag-attributes)s after the name
 
-e.g.: [Badge label='license' message='MIT' color='informational' link='https://github.com/efficientyboosters/documentation_builder/blob/main/LICENSE' &rsqb;
+e.g.: [!CustomBadge label='license' message='MIT' color='informational' link='https://github.com/efficientyboosters/documentation_builder/blob/main/LICENSE' &rsqb;
 [![GitHub License](https://img.shields.io/badge/license-MIT-blue)](https://github.com/efficientyboosters/documentation_builder/blob/main/LICENSE)
 <a id='badge-attributes'></a>
 
