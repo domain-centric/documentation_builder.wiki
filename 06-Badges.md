@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/06-Badges.mdt using the documentation_builder package on: 2021-10-13 20:36:45.860607.)
+[//]: # (This file was generated from: doc/template/06-Badges.mdt using the documentation_builder package on: 2021-10-13 20:48:46.487870.)
 <a id='lib-parser-badge-parser-dart-badge'></a>[Badge](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#lib-parser-badge-parser-dart-badge)s are images with text that inform the user on the technology used in a project and other relevant information such as links to
 - code repository
 - project licence
@@ -90,7 +90,7 @@ It is a Uri that points to a web site page.
 ### CustomBadge
 - **[CustomBadge  tooltip='GitHub License' label='license' message='MIT' link='https://github.com/efficientyboosters/documentation_builder/blob/main/LICENSE'  &rsqb;**
 - Creates a [CustomBadge](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#custombadge) that is defined with customizable [Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Tags#tag-attributes)s.
-- E.g.: [![GitHub License](https://img.shields.io//badge/license-MIT-informational)](https://github.com/efficientyboosters/documentation_builder/blob/main/LICENSE)
+- E.g.: [![GitHub License](https://img.shields.io/badge/license-MIT-informational)](https://github.com/efficientyboosters/documentation_builder/blob/main/LICENSE)
 - Attributes:
   - optional [ToolTipAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#tool-tip-attribute)
   - required [LabelAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#label-attribute)
@@ -103,7 +103,7 @@ It is a Uri that points to a web site page.
 ### PubPackageBadge
 - **[PubPackageBadge&rsqb;**
 - Creates a [PubPackageBadge](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#pubpackagebadge) that is defined with customizable [Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Tags#tag-attributes)s.
-- E.g.: [![GitHub License](https://img.shields.io//badge/license-MIT-informational)](https://github.com/efficientyboosters/documentation_builder/blob/main/LICENSE)
+- E.g.: [![Pub Package](https://img.shields.io/pub/v/documentation_builder)](https://pub.dev/packages/documentation_builder)
 - Attributes:
   - optional [ToolTipAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#tool-tip-attribute)
 
