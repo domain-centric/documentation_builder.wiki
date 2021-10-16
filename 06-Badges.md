@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/06-Badges.mdt using the documentation_builder package on: 2021-10-13 20:48:46.487870.)
+[//]: # (This file was generated from: doc/template/06-Badges.mdt using the documentation_builder package on: 2021-10-16 15:44:08.626585.)
 <a id='lib-parser-badge-parser-dart-badge'></a>[Badge](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#lib-parser-badge-parser-dart-badge)s are images with text that inform the user on the technology used in a project and other relevant information such as links to
 - code repository
 - project licence
@@ -104,6 +104,15 @@ It is a Uri that points to a web site page.
 - **[PubPackageBadge&rsqb;**
 - Creates a [PubPackageBadge](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#pubpackagebadge) that is defined with customizable [Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Tags#tag-attributes)s.
 - E.g.: [![Pub Package](https://img.shields.io/pub/v/documentation_builder)](https://pub.dev/packages/documentation_builder)
+- Attributes:
+  - optional [ToolTipAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#tool-tip-attribute)
+
+
+<a id='githubbadge'></a>
+### GitHubBadge
+- **[GitHubBadge&rsqb;**
+- Creates a [GitHubBadge](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#githubbadge) that is defined with customizable [Attribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Tags#tag-attributes)s.
+- E.g.: [![Code Repository](https://img.shields.io/badge/repository-git%20hub-informational)](https://github.com/efficientyboosters/documentation_builder)
 - Attributes:
   - optional [ToolTipAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#tool-tip-attribute)
 
