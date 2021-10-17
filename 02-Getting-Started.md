@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/02-Getting-Started.mdt using the documentation_builder package on: 2021-10-17 13:41:50.842688.)
+[//]: # (This file was generated from: doc/template/02-Getting-Started.mdt using the documentation_builder package on: 2021-10-17 13:45:26.960454.)
 - Read the [Wiki documentation](https://github.com/efficientyboosters/documentation_builder/wiki)
 - [Install the documentation_builder package](https://pub.dev/packages/documentation_builder/install) in your project
 - Create 'doc/template' directories in the root of your project

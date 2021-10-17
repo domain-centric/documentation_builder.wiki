@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/05-Links.mdt using the documentation_builder package on: 2021-10-17 13:41:50.844776.)
+[//]: # (This file was generated from: doc/template/05-Links.mdt using the documentation_builder package on: 2021-10-17 13:45:26.958457.)
 <a id='lib-parser-link-parser-dart-link'></a>You can refer to other parts of the documentation using [Link](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#lib-parser-link-parser-dart-link)s.
 [Link](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#lib-parser-link-parser-dart-link)s:
 - are references between square brackets [] in [TemplateFile](https://github.com/efficientyboosters/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile)s, e.g.: [MyClass&rsqb;
@@ -22,17 +22,17 @@ Example: documentation_builder/issues?q=is%3Aissue+is%3Aclosed
 
 <a id='title-attribute'></a>
 ### Title Attribute
-You can specify a title with a [TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Tags#title-attribute).
-[TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Tags#title-attribute)s are often optional.
+You can specify a title with a [TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#title-attribute).
+[TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#title-attribute)s are often optional.
 
 You can precede the title with a number of hashes #: to indicate the title level, e.g.:
 - #=chapter
 - ##=paragraph
 - ###=sub paragraph
 
-[TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Tags#title-attribute) example: title='## My Title'
+[TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#title-attribute) example: title='## My Title'
 
-A [TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/04-Tags#title-attribute)s can be referenced in the documentation, e.g. with a [MarkdownFileLink](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#markdown-file-links) or [DartCodeLink](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#dart-code-links)
+A [TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#title-attribute)s can be referenced in the documentation, e.g. with a [MarkdownFileLink](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#markdown-file-links) or [DartCodeLink](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#dart-code-links)
 <a id='link-types'></a>
 
 
