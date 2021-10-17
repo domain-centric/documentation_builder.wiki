@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2021-10-17 13:45:26.962446.)
+[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2021-10-17 14:39:20.672124.)
 <a id='table-of-contents'></a>
 # Table of contents
 
@@ -56,6 +56,7 @@
     - [PubPackageBadge](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#pubpackagebadge)
     - [GitHubBadge](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#githubbadge)
     - [GitHubWikiBadge](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#githubwikibadge)
+    - [GitHubStarsBadge](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#githubstarsbadge)
 
 **[07 Generating Documentation Files](https://github.com/efficientyboosters/documentation_builder/wiki/07-Generating-Documentation-Files)**
 
