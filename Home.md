@@ -1,11 +1,11 @@
-[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2021-10-17 15:59:00.833014.)
+[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2021-10-17 16:00:54.021036.)
 [![Pub Package](https://img.shields.io/pub/v/documentation_builder)](https://pub.dev/packages/documentation_builder)
 [![Code Repository](https://img.shields.io/badge/repository-git%20hub-informational)](https://github.com/efficientyboosters/documentation_builder)
 [![Github Wiki](https://img.shields.io/badge/documentation-wiki-informational)](https://github.com/efficientyboosters/documentation_builder/wiki)
 [![GitHub Stars](https://img.shields.io/github/stars/efficientyboosters/documentation_builder)](https://github.com/efficientyboosters/documentation_builder/stargazers)
 [![GitHub License](https://img.shields.io/badge/license-MIT-informational)](https://github.com/efficientyboosters/documentation_builder/blob/main/LICENSE)
 [![GitHub Issues](https://img.shields.io/github/issues/efficientyboosters/documentation_builder)](https://github.com/efficientyboosters/documentation_builder/issues)
-[GitHubPullRequestsBadge](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#githubpullrequestsbadge)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/efficientyboosters/documentation_builder)](https://github.com/efficientyboosters/documentation_builder/pulls)
 
 <a id='table-of-contents'></a>
 # Table of contents
