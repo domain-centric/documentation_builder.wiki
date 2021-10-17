@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/06-Badges.mdt using the documentation_builder package on: 2021-10-16 15:44:08.626585.)
+[//]: # (This file was generated from: doc/template/06-Badges.mdt using the documentation_builder package on: 2021-10-17 13:41:50.843693.)
 <a id='lib-parser-badge-parser-dart-badge'></a>[Badge](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#lib-parser-badge-parser-dart-badge)s are images with text that inform the user on the technology used in a project and other relevant information such as links to
 - code repository
 - project licence
