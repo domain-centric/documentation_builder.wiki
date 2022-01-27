@@ -1,24 +1,24 @@
-[//]: # (This file was generated from: doc/template/03-Markdown-Template-Files.mdt using the documentation_builder package on: 2021-10-17 16:00:54.018034.)
-<a id='lib-builder-template-builder-dart-templatefile'></a>[TemplateFile](https://github.com/efficientyboosters/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile)s are text files with that can contain:
+[//]: # (This file was generated from: doc/template/03-Markdown-Template-Files.mdt using the documentation_builder package on: 2022-01-27 14:39:42.375576.)
+<a id='lib-builder-template-builder-dart-templatefile'></a>[TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile)s are text files with that can contain:
 - [Markdown](https://www.markdownguide.org/cheat-sheet/) text
-- [Tag](https://github.com/efficientyboosters/documentation_builder/wiki/04-Tags#lib-parser-tag-parser-dart-tag)s
-- [Link](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#lib-parser-link-parser-dart-link)s
-- [Badge](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#lib-parser-badge-parser-dart-badge)s
+- [Tag](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#lib-parser-tag-parser-dart-tag)s
+- [Link](https://github.com/domain-centric/documentation_builder/wiki/05-Links#lib-parser-link-parser-dart-link)s
+- [Badge](https://github.com/domain-centric/documentation_builder/wiki/06-Badges#lib-parser-badge-parser-dart-badge)s
 
-[TemplateFile](https://github.com/efficientyboosters/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile)s are converted to [GeneratedFile](https://github.com/efficientyboosters/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-generatedfile)s
-
-
-<a id='lib-builder-template-builder-dart-markdowntemplatefile'></a>[MarkdownTemplateFile](https://github.com/efficientyboosters/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-markdowntemplatefile)s are [TemplateFile](https://github.com/efficientyboosters/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile)s that have a MarkDownTemplate (.mdt) extension.
+[TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile)s are converted to [GeneratedFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-generatedfile)s
 
 
-<a id='lib-builder-template-builder-dart-generatedfile'></a>The [DocumentationBuilder](https://github.com/efficientyboosters/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) converts [TemplateFile](https://github.com/efficientyboosters/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile)s to [GeneratedFile](https://github.com/efficientyboosters/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-generatedfile)s.
+<a id='lib-builder-template-builder-dart-markdowntemplatefile'></a>[MarkdownTemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-markdowntemplatefile)s are [TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile)s that have a MarkDownTemplate (.mdt) extension.
+
+
+<a id='lib-builder-template-builder-dart-generatedfile'></a>The [DocumentationBuilder](https://github.com/domain-centric/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) converts [TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile)s to [GeneratedFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-generatedfile)s.
 It will replace the following with generated text:
-- [Tag](https://github.com/efficientyboosters/documentation_builder/wiki/04-Tags#lib-parser-tag-parser-dart-tag)s
-- [Link](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#lib-parser-link-parser-dart-link)s
-- [Badge](https://github.com/efficientyboosters/documentation_builder/wiki/06-Badges#lib-parser-badge-parser-dart-badge)s
+- [Tag](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#lib-parser-tag-parser-dart-tag)s
+- [Link](https://github.com/domain-centric/documentation_builder/wiki/05-Links#lib-parser-link-parser-dart-link)s
+- [Badge](https://github.com/domain-centric/documentation_builder/wiki/06-Badges#lib-parser-badge-parser-dart-badge)s
 
-[GeneratedFile](https://github.com/efficientyboosters/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-generatedfile)s may have a different file extensions.
-e.g. [MarkdownTemplateFile](https://github.com/efficientyboosters/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-markdowntemplatefile) (with .mdt extension) will typically be translated
+[GeneratedFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-generatedfile)s may have a different file extensions.
+e.g. [MarkdownTemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-markdowntemplatefile) (with .mdt extension) will typically be translated
 to MarkDown files (with .md extension) extension.
 
 
@@ -33,7 +33,7 @@ A README.md file typically include information on:
 - How to use it
 - other relevant high level information
 
-A README.mdt is a [TemplateFile](https://github.com/efficientyboosters/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile) that is used by the [DocumentationBuilder](https://github.com/efficientyboosters/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder)
+A README.mdt is a [TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile) that is used by the [DocumentationBuilder](https://github.com/domain-centric/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder)
 to create or override the README.md file in the root of your dart project.
 
 
@@ -45,7 +45,7 @@ To support tools that parse CHANGELOG.md, use the following format:
 - The version headings are either a chapter (#) or a paragraph (##).
 - The version heading text contains a package version number, optionally prefixed with “v”.
 
-A CHANGELOG.mdt is a [TemplateFile](https://github.com/efficientyboosters/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile) that is used by the [DocumentationBuilder](https://github.com/efficientyboosters/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder)
+A CHANGELOG.mdt is a [TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile) that is used by the [DocumentationBuilder](https://github.com/domain-centric/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder)
 to create or override the CHANGELOG.md file in the root of your dart project.
 
 A CHANGELOG.mdt can use the [TODO CHANGELOG_TAG] which will generate the
@@ -59,7 +59,7 @@ Project's that are stored in [Github](https://github.com/) can have wiki pages.
 See [Github Wiki pages](TODO%20Add%20link) for more information.
 
 
-Any [TemplateFile](https://github.com/efficientyboosters/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile) is considered to be a [WikiTemplateFactory] when:
+Any [TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile) is considered to be a [WikiTemplateFactory] when:
 - Its name is: Home.mdt This is the wiki landing page which often contains a [TableOfContentTag]
 - Its name starts with 2 digits, and has a .mdt extension (e.g.: 02-Getting-Started.mdt)
 
@@ -70,7 +70,7 @@ This directory is a clone of the [GitHub wiki repository](https://docs.github.co
 <a id='example-template-file'></a>
 # example template file
 Your Dart/Flutter project can have an example.md file
-A example.mdt is a [TemplateFile](https://github.com/efficientyboosters/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile) that is used by the
-[DocumentationBuilder](https://github.com/efficientyboosters/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) to create or override the example.md file in the
+A example.mdt is a [TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile) that is used by the
+[DocumentationBuilder](https://github.com/domain-centric/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) to create or override the example.md file in the
 example folder of your dart project.
 

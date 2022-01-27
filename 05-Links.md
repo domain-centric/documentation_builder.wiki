@@ -1,11 +1,11 @@
-[//]: # (This file was generated from: doc/template/05-Links.mdt using the documentation_builder package on: 2021-10-17 16:00:54.019032.)
-<a id='lib-parser-link-parser-dart-link'></a>You can refer to other parts of the documentation using [Link](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#lib-parser-link-parser-dart-link)s.
-[Link](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#lib-parser-link-parser-dart-link)s:
-- are references between square brackets [] in [TemplateFile](https://github.com/efficientyboosters/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile)s, e.g.: [MyClass&rsqb;
+[//]: # (This file was generated from: doc/template/05-Links.mdt using the documentation_builder package on: 2022-01-27 14:39:42.383558.)
+<a id='lib-parser-link-parser-dart-link'></a>You can refer to other parts of the documentation using [Link](https://github.com/domain-centric/documentation_builder/wiki/05-Links#lib-parser-link-parser-dart-link)s.
+[Link](https://github.com/domain-centric/documentation_builder/wiki/05-Links#lib-parser-link-parser-dart-link)s:
+- are references between square brackets [] in [TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile)s, e.g.: [MyClass&rsqb;
 - can have optional or required attributes, e.g.: [MyClass title='Link to my class'&rsqb;
 
-The [DocumentationBuilder](https://github.com/efficientyboosters/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) will try to convert these to hyperlinks that point to an existing http uri.
-The [Link](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#lib-parser-link-parser-dart-link) will not be replaced to a hyperlink when the uri does not exits.
+The [DocumentationBuilder](https://github.com/domain-centric/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) will try to convert these to hyperlinks that point to an existing http uri.
+The [Link](https://github.com/domain-centric/documentation_builder/wiki/05-Links#lib-parser-link-parser-dart-link) will not be replaced to a hyperlink when the uri does not exits.
 <a id='link-attributes'></a>
 
 
@@ -14,7 +14,7 @@ The [Link](https://github.com/efficientyboosters/documentation_builder/wiki/05-L
 
 <a id='uri-suffix-path-attribute'></a>
 ### Uri Suffix Path Attribute
-[UriSuffixPath](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#uri-suffix-path-attribute) is a path that can be appended to a http [Uri]
+[UriSuffixPath](https://github.com/domain-centric/documentation_builder/wiki/05-Links#uri-suffix-path-attribute) is a path that can be appended to a http [Uri]
 It may only use valid [Uri] characters
 
 Example: documentation_builder/issues?q=is%3Aissue+is%3Aclosed
@@ -22,17 +22,17 @@ Example: documentation_builder/issues?q=is%3Aissue+is%3Aclosed
 
 <a id='title-attribute'></a>
 ### Title Attribute
-You can specify a title with a [TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#title-attribute).
-[TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#title-attribute)s are often optional.
+You can specify a title with a [TitleAttribute](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#title-attribute).
+[TitleAttribute](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#title-attribute)s are often optional.
 
 You can precede the title with a number of hashes #: to indicate the title level, e.g.:
 - #=chapter
 - ##=paragraph
 - ###=sub paragraph
 
-[TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#title-attribute) example: title='## My Title'
+[TitleAttribute](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#title-attribute) example: title='## My Title'
 
-A [TitleAttribute](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#title-attribute)s can be referenced in the documentation, e.g. with a [MarkdownFileLink](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#markdown-file-links) or [DartCodeLink](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#dart-code-links)
+A [TitleAttribute](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#title-attribute)s can be referenced in the documentation, e.g. with a [MarkdownFileLink](https://github.com/domain-centric/documentation_builder/wiki/05-Links#markdown-file-links) or [DartCodeLink](https://github.com/domain-centric/documentation_builder/wiki/05-Links#dart-code-links)
 <a id='link-types'></a>
 
 
@@ -90,7 +90,7 @@ You can the following optional attributes:
 ### PubDev package links
 A [PubDevPackageLink] links point to a [PubDev](https://pub.dev) package.
 
-The [DocumentationBuilder](https://github.com/efficientyboosters/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) will check if any valid package name
+The [DocumentationBuilder](https://github.com/domain-centric/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) will check if any valid package name
 (lower case letter, numbers and underscores) between
 square brackets exists as a package on https://pub.dev.
 
@@ -106,24 +106,24 @@ You can use the optional title attribute, e.g.:
 
 <a id='markdown-file-links'></a>
 ### Markdown file links
-A [MarkdownFileLink](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#markdown-file-links) links point to an other [GeneratedFile](https://github.com/efficientyboosters/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-generatedfile).
+A [MarkdownFileLink](https://github.com/domain-centric/documentation_builder/wiki/05-Links#markdown-file-links) links point to an other [GeneratedFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-generatedfile).
 
-The [DocumentationBuilder](https://github.com/efficientyboosters/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) will try to find this [GeneratedFile](https://github.com/efficientyboosters/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-generatedfile) and
+The [DocumentationBuilder](https://github.com/domain-centric/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) will try to find this [GeneratedFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-generatedfile) and
 replace the link to a hyperlink with an absolute Url.
 
 You can use :
 - the template name e.g.: [README.mdt&rsqb;
 - the output name e.g.: [README.md&rsqb;
-- the [ProjectFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/04-Tags#project-file-path-attribute), e.g.: [doc/template/README.md&rsqb;
+- the [ProjectFilePath](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#project-file-path-attribute), e.g.: [doc/template/README.md&rsqb;
 - an optional optional title attribute, e.g.:
 [README.mdt title='About this project'&rsqb;
 
-Note that the [DocumentationBuilder](https://github.com/efficientyboosters/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) ignores letter casing.
+Note that the [DocumentationBuilder](https://github.com/domain-centric/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) ignores letter casing.
 
 
 <a id='dart-code-links'></a>
 ### Dart code links
-A [DartCodeLink](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#dart-code-links) is a [Link](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#lib-parser-link-parser-dart-link) to a piece of Dart code.
+A [DartCodeLink](https://github.com/domain-centric/documentation_builder/wiki/05-Links#dart-code-links) is a [Link](https://github.com/domain-centric/documentation_builder/wiki/05-Links#lib-parser-link-parser-dart-link) to a piece of Dart code.
 You can make a link to any library members, e.g.:
 - constant
 - function
@@ -146,15 +146,15 @@ These library members can be referred to in [MarkdownPage]'s using brackets. e.g
   - [MyExtension.get.myField]
   - [MyExtension.set.myField]
   - [MyExtension.myMethod]
-You can also include the library name or the full [DartFilePath](https://github.com/efficientyboosters/documentation_builder/wiki/04-Tags#dart-file-path-attribute) in case a project uses same member names in different libraries, e.g.:
+You can also include the library name or the full [DartFilePath](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#dart-file-path-attribute) in case a project uses same member names in different libraries, e.g.:
 - [my_lib.dart|myConstant]
 - [lib/my_lib.dart|myFunction]
 
-The [DocumentationBuilder](https://github.com/efficientyboosters/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) will try to resolve these [MemberLink]s in the following order:
-- Within the [MarkdownPage], e.g.: link it to the position of a [ImportDartDocTag](https://github.com/efficientyboosters/documentation_builder/wiki/04-Tags#import-dart-documentation-comments-tag)
-- Within another [WikiMarkdownTemplateFile], e.g.: link it to the position of a [ImportDartDocTag](https://github.com/efficientyboosters/documentation_builder/wiki/04-Tags#import-dart-documentation-comments-tag)
+The [DocumentationBuilder](https://github.com/domain-centric/documentation_builder/wiki/01-Documentation-Builder#lib-builder-documentation-builder-dart-documentationbuilder) will try to resolve these [MemberLink]s in the following order:
+- Within the [MarkdownPage], e.g.: link it to the position of a [ImportDartDocTag](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#import-dart-documentation-comments-tag)
+- Within another [WikiMarkdownTemplateFile], e.g.: link it to the position of a [ImportDartDocTag](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#import-dart-documentation-comments-tag)
 - Link it to a [GitHubProjectCodeLink]
-The [Link](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#lib-parser-link-parser-dart-link) will not be replaced when the [Link](https://github.com/efficientyboosters/documentation_builder/wiki/05-Links#lib-parser-link-parser-dart-link) can not be resolved
+The [Link](https://github.com/domain-centric/documentation_builder/wiki/05-Links#lib-parser-link-parser-dart-link) will not be replaced when the [Link](https://github.com/domain-centric/documentation_builder/wiki/05-Links#lib-parser-link-parser-dart-link) can not be resolved
 
 
  //TODO PREVIOUS_HOME_NEXT LINKS FOR WIKI PAGES
