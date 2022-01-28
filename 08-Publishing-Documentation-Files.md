@@ -1,30 +1,14 @@
-[//]: # (This file was generated from: doc/template/08-Publishing-Documentation-Files.mdt using the documentation_builder package on: 2022-01-28 10:12:00.092307.)
+[//]: # (This file was generated from: doc/template/08-Publishing-Documentation-Files.mdt using the documentation_builder package on: 2022-01-28 11:13:34.108184.)
 You need to publish the [GeneratedMarkdownFile]s to make them available for reading on web pages.
 The following paragraphs will explain how.<a id='publishing-none-wiki-pages'></a>
 
 
 ## Publishing none Wiki pages
-
-[MarkDownFile]s that are not [WikiFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#wiki-template-files)s are published:
-- on https://github.com: by committing and pushing the files to [GitHub](https://github.com) using ```git commit``` and ```git push``` commands
-- on https://pub.dev: by publishing your project to [PubDev](https://pub.dev) using ```dart pub publish``` or ```flutter pub publish``` commands<a id='cloning-wiki-pages'></a>
+<a id='cloning-wiki-pages'></a>
 
 
 ## Cloning Wiki pages
-
-Before you can publish the Wiki files to [GitHub](https://github.com), you must first clone the Wiki pages into your local project. You only have to do this the first time:
-- Create a Wiki page on your github project:
-  - Open in browser: ```https://github.com/<user_name>/<repository_name>/wiki```
-  - Click New Page button
-  - Edit page (add some dummy title and text)
-  - Click Save page
-- Clone the Wiki pages in your local project
-  - Open the command line and go to your project (e.g.: C:\Users\myName\AndroidStudioProjects\my_project)
-  - Go into the doc directory (this directory was already created when making the template files)
-  - Enter command: ```git clone https://github.com/<user_name>/<repository_name>.wiki.git```
-    (you can also find the clone url on the bottom right of the github Wiki pages)
-
-You can now generate the documentation files (see...). The Wiki pages will be stored in the doc/<>project_name>.wiki directory.<a id='publishing-wiki-pages'></a>
+<a id='publishing-wiki-pages'></a>
 
 
 ## Publishing Wiki pages
