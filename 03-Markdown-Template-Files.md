@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/03-Markdown-Template-Files.mdt using the documentation_builder package on: 2022-01-27 14:39:42.375576.)
+[//]: # (This file was generated from: doc/template/03-Markdown-Template-Files.mdt using the documentation_builder package on: 2022-01-28 07:37:54.514039.)
 <a id='lib-builder-template-builder-dart-templatefile'></a>[TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-builder-template-builder-dart-templatefile)s are text files with that can contain:
 - [Markdown](https://www.markdownguide.org/cheat-sheet/) text
 - [Tag](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#lib-parser-tag-parser-dart-tag)s
