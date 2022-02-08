@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/06-Badges.mdt using the documentation_builder package on: 2022-01-29 13:07:36.845186.)
+[//]: # (This file was generated from: doc/template/06-Badges.mdt using the documentation_builder package on: 2022-02-08 16:05:47.922655.)
 <a id='lib-parser-badge-parser-dart-badge'></a>[Badge](https://github.com/domain-centric/documentation_builder/wiki/06-Badges#lib-parser-badge-parser-dart-badge)s are images with text that inform the user on the technology used in a project and other relevant information such as links to
 - code repository
 - project licence
