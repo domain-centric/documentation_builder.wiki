@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/02-Getting-Started.mdt using the documentation_builder package on: 2022-02-09 10:56:12.776606.)
+[//]: # (This file was generated from: doc/template/02-Getting-Started.mdt using the documentation_builder package on: 2022-02-09 11:01:09.924709.)
 - Read the [Wiki documentation](https://github.com/domain-centric/documentation_builder/wiki)
 - [Install the documentation_builder package](https://pub.dev/packages/documentation_builder/install) in your project
 - Create 'doc/template' directories in the root of your project
