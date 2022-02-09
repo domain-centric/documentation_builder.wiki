@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/03-Markdown-Template-Files.mdt using the documentation_builder package on: 2022-02-09 14:09:17.245813.)
+[//]: # (This file was generated from: doc/template/03-Markdown-Template-Files.mdt using the documentation_builder package on: 2022-02-09 14:21:41.155163.)
 <a id='lib-src-builder-template-builder-dart-templatefile'></a>[TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-src-builder-template-builder-dart-templatefile)s are text files with that can contain:
 - [Markdown](https://www.markdownguide.org/cheat-sheet/) text
 - [Tag](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#lib-src-parser-tag-parser-dart-tag)s
@@ -61,13 +61,15 @@ of the project
 <a id='wiki-template-files'></a>
 # Wiki template files
 Project's that are stored in [Github](https://github.com/) can have wiki pages.
-[Github](https://github.com/) wiki pages are [WikiTemplateFactory]s.
-See [Github Wiki pages](TODO%20Add%20link) for more information.
+[Github](https://github.com/) wiki pages are [TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-src-builder-template-builder-dart-templatefile)s.
+See [Github Wiki pages](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)
+for more information.
 
-
-Any [TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-src-builder-template-builder-dart-templatefile) is considered to be a [WikiTemplateFactory] when:
+Any [TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-src-builder-template-builder-dart-templatefile) is considered to be a Wiki Template File when:
 - Its name is: Home.mdt This is the wiki landing page which often contains a [TableOfContentTag]
 - Its name starts with 2 digits, and has a .mdt extension (e.g.: 02-Getting-Started.mdt)
+
+Note that spaces are replaced with - in the file name, and vice versa for the title.
 
 All generated [WikiTemplateFactory]s are stored in the doc/<project name&gt;.wiki directory.
 This directory is a clone of the [GitHub wiki repository](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages#adding-or-editing-wiki-pages-locally).
