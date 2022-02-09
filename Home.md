@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2022-02-09 13:08:21.731286.)
+[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2022-02-09 13:56:35.085816.)
 [![Pub Package](https://img.shields.io/pub/v/documentation_builder)](https://pub.dev/packages/documentation_builder)
 [![Code Repository](https://img.shields.io/badge/repository-git%20hub-informational)](https://github.com/domain-centric/documentation_builder)
 [![Github Wiki](https://img.shields.io/badge/documentation-wiki-informational)](https://github.com/domain-centric/documentation_builder/wiki)
@@ -15,6 +15,8 @@
 
 **[02 Getting Started](https://github.com/domain-centric/documentation_builder/wiki/02-Getting-Started)**
 
+- [Read about `build.yaml` at https://pub.dev/packages/build_config](https://github.com/domain-centric/documentation_builder/wiki/02-Getting-Started#read-about-build-yaml-at-https-pub-dev-packages-build-config)
+- [The following in needed for documentation_builder, see https://pub.dev/packages/documentation_builder](https://github.com/domain-centric/documentation_builder/wiki/02-Getting-Started#the-following-in-needed-for-documentation-builder-see-https-pub-dev-packages-documentation-builder)
 
 **[03 Markdown Template Files](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files)**
 
