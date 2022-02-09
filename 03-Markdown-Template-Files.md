@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/03-Markdown-Template-Files.mdt using the documentation_builder package on: 2022-02-09 11:01:09.927729.)
+[//]: # (This file was generated from: doc/template/03-Markdown-Template-Files.mdt using the documentation_builder package on: 2022-02-09 11:26:06.818947.)
 <a id='lib-src-builder-template-builder-dart-templatefile'></a>[TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-src-builder-template-builder-dart-templatefile)s are text files with that can contain:
 - [Markdown](https://www.markdownguide.org/cheat-sheet/) text
 - [Tag](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#lib-src-parser-tag-parser-dart-tag)s
@@ -6,6 +6,8 @@
 - [Badge](https://github.com/domain-centric/documentation_builder/wiki/06-Badges#lib-src-parser-badge-parser-dart-badge)s
 
 [TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-src-builder-template-builder-dart-templatefile)s are converted to [GeneratedFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-src-builder-template-builder-dart-generatedfile)s
+[TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-src-builder-template-builder-dart-templatefile)s are stored stored in the doc/template folders in the
+root of the project.
 
 
 <a id='lib-src-builder-template-builder-dart-markdowntemplatefile'></a>[MarkdownTemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-src-builder-template-builder-dart-markdowntemplatefile)s are [TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-src-builder-template-builder-dart-templatefile)s that have a MarkDownTemplate (.mdt) extension.
@@ -35,6 +37,8 @@ A README.md file typically include information on:
 
 A README.mdt is a [TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-src-builder-template-builder-dart-templatefile) that is used by the [DocumentationBuilder](https://github.com/domain-centric/documentation_builder/wiki/01-Documentation-Builder#lib-src-builder-documentation-builder-dart-documentationbuilder)
 to create or override the README.md file in the root of your dart project.
+The README.mdt file is stored in the doc/template folders in the root of the
+project
 
 
 <a id='changelog-template-file'></a>
@@ -49,7 +53,9 @@ A CHANGELOG.mdt is a [TemplateFile](https://github.com/domain-centric/documentat
 to create or override the CHANGELOG.md file in the root of your dart project.
 
 A CHANGELOG.mdt can use the [TODO CHANGELOG_TAG] which will generate the
-versions assuming you are using GitHub and mark very version as a milestone
+versions assuming you are using GitHub and mark very version as a milestone.
+The CHANGELOG.mdt file is stored in the doc/template folders in the root
+of the project
 
 
 <a id='wiki-template-files'></a>
@@ -73,4 +79,6 @@ Your Dart/Flutter project can have an example.md file
 A example.mdt is a [TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-src-builder-template-builder-dart-templatefile) that is used by the
 [DocumentationBuilder](https://github.com/domain-centric/documentation_builder/wiki/01-Documentation-Builder#lib-src-builder-documentation-builder-dart-documentationbuilder) to create or override the example.md file in the
 example folder of your dart project.
+The example.mdt file is stored in the doc/template folders in the root of
+the project
 
