@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/01-Documentation-Builder.mdt using the documentation_builder package on: 2022-02-09 11:31:35.007823.)
+[//]: # (This file was generated from: doc/template/01-Documentation-Builder.mdt using the documentation_builder package on: 2022-02-09 13:08:21.720344.)
 <a id='lib-src-builder-documentation-builder-dart-documentationbuilder'></a>Generates markdown documentation files from markdown template files.
 This can be useful when you write documentation for a
 [Dart](https://dart.dev/) or [Flutter](https://flutter.dev/) project
