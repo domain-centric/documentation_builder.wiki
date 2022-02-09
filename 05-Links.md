@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/05-Links.mdt using the documentation_builder package on: 2022-02-09 10:40:11.748356.)
+[//]: # (This file was generated from: doc/template/05-Links.mdt using the documentation_builder package on: 2022-02-09 10:56:12.779504.)
 {ImportDartDoc path='lib/parser/link_parser.dart|Link'}<a id='link-attributes'></a>
 
 

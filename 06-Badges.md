@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/06-Badges.mdt using the documentation_builder package on: 2022-02-09 10:40:11.748356.)
+[//]: # (This file was generated from: doc/template/06-Badges.mdt using the documentation_builder package on: 2022-02-09 10:56:12.782498.)
 {ImportDartDoc path='lib/parser/badge_parser.dart|Badge'}<a id='badge-attributes'></a>
 
 

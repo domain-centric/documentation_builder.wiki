@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/04-Tags.mdt using the documentation_builder package on: 2022-02-09 10:40:11.746365.)
+[//]: # (This file was generated from: doc/template/04-Tags.mdt using the documentation_builder package on: 2022-02-09 10:56:12.780503.)
 {ImportDartDoc path='lib/parser/tag_parser.dart|Tag'}
 
 {ImportDartDoc path='lib/parser/attribute_parser.dart|Attribute' title='## Tag Attributes'}

@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/07-Generating-Documentation-Files.mdt using the documentation_builder package on: 2022-02-09 10:40:11.749421.)
+[//]: # (This file was generated from: doc/template/07-Generating-Documentation-Files.mdt using the documentation_builder package on: 2022-02-09 10:56:12.781499.)
 {importDartDoc path='lib/builder/documentation_builder.dart|DocumentationBuilder.run'}
 
 These commands are cumbersome.
