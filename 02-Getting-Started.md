@@ -1,14 +1,10 @@
-[//]: # (This file was generated from: doc/template/02-Getting-Started.mdt using the documentation_builder package on: 2022-02-09 13:56:35.083839.)
+[//]: # (This file was generated from: doc/template/02-Getting-Started.mdt using the documentation_builder package on: 2022-02-09 14:03:00.319545.)
 - Read the [Wiki documentation](https://github.com/domain-centric/documentation_builder/wiki)
 - [Install the documentation_builder package](https://pub.dev/packages/documentation_builder/install) in your project
 - Add a build.yaml file to the root of your project with the following lines (merge lines if build.yaml file already exists):
-```<a id='read-about-build-yaml-at-https-pub-dev-packages-build-config'></a>
-
-# Read about `build.yaml` at https://pub.dev/packages/build_config
-<a id='the-following-in-needed-for-documentation-builder-see-https-pub-dev-packages-documentation-builder'></a>
-
-# The following in needed for documentation_builder, see https://pub.dev/packages/documentation_builder
-
+```
+&#35; Read about `build.yaml` at https://pub.dev/packages/build_config
+&#35; The following in needed for documentation_builder, see https://pub.dev/packages/documentation_builder
 targets:
   $default:
     sources:
