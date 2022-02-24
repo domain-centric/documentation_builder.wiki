@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2022-02-24 15:48:15.467303.)
+[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2022-02-24 16:25:30.689246.)
 [![Pub Package](https://img.shields.io/pub/v/documentation_builder)](https://pub.dev/packages/documentation_builder)
 [![Code Repository](https://img.shields.io/badge/repository-git%20hub-informational)](https://github.com/domain-centric/documentation_builder)
 [![Github Wiki](https://img.shields.io/badge/documentation-wiki-informational)](https://github.com/domain-centric/documentation_builder/wiki)
@@ -68,14 +68,18 @@
     - [GitHubIssuesBadge](https://github.com/domain-centric/documentation_builder/wiki/06-Badges#githubissuesbadge)
     - [GitHubPullRequestsBadge](https://github.com/domain-centric/documentation_builder/wiki/06-Badges#githubpullrequestsbadge)
 
-**[07 Generating Documentation Files](https://github.com/domain-centric/documentation_builder/wiki/07-Generating-Documentation-Files)**
+**[07 Generating](https://github.com/domain-centric/documentation_builder/wiki/07-Generating)**
 
 
-**[08 Publishing Documentation Files](https://github.com/domain-centric/documentation_builder/wiki/08-Publishing-Documentation-Files)**
+**[08 Publishing](https://github.com/domain-centric/documentation_builder/wiki/08-Publishing)**
 
-  - [Publishing none Wiki pages](https://github.com/domain-centric/documentation_builder/wiki/08-Publishing-Documentation-Files#publishing-none-wiki-pages)
-  - [Cloning Wiki pages](https://github.com/domain-centric/documentation_builder/wiki/08-Publishing-Documentation-Files#cloning-wiki-pages)
-  - [Publishing Wiki pages](https://github.com/domain-centric/documentation_builder/wiki/08-Publishing-Documentation-Files#publishing-wiki-pages)
+  - [Publishing none Wiki pages](https://github.com/domain-centric/documentation_builder/wiki/08-Publishing#publishing-none-wiki-pages)
+  - [Cloning Wiki pages](https://github.com/domain-centric/documentation_builder/wiki/08-Publishing#cloning-wiki-pages)
+  - [Publishing Wiki pages](https://github.com/domain-centric/documentation_builder/wiki/08-Publishing#publishing-wiki-pages)
+  - [Tool](https://github.com/domain-centric/documentation_builder/wiki/08-Publishing#tool)
 
-**[09 Examples](https://github.com/domain-centric/documentation_builder/wiki/09-Examples)**
+**[09 Generate and Publish Tool](https://github.com/domain-centric/documentation_builder/wiki/09-Generate-and-Publish-Tool)**
+
+
+**[10 Examples](https://github.com/domain-centric/documentation_builder/wiki/10-Examples)**
 
