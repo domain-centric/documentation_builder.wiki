@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/09-Generate-and-Publish-Tool.mdt using the documentation_builder package on: 2022-02-24 16:37:10.124768.)
+[//]: # (This file was generated from: doc/template/09-Generate-and-Publish-Tool.mdt using the documentation_builder package on: 2022-02-24 16:39:33.257580.)
 You can [generate](https://github.com/domain-centric/documentation_builder/wiki/07-Generating) and [publish](https://github.com/domain-centric/documentation_builder/wiki/08-Publishing) the documentation
 files by typing several commands in the command line, but this is cumbersome.
 
@@ -15,5 +15,5 @@ main() {
 ```
 
 
-You can now run these commands by running the 'generate_markdown_files.dart' file from your
+You can now run these commands by running the 'documentation_builder.dart' file from your
 favourite IDE.
