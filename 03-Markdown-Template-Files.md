@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/03-Markdown-Template-Files.mdt using the documentation_builder package on: 2022-02-21 14:06:48.796582.)
+[//]: # (This file was generated from: doc/template/03-Markdown-Template-Files.mdt using the documentation_builder package on: 2022-02-24 12:43:36.920036.)
 <a id='lib-src-builder-template-builder-dart-templatefile'></a>[TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-src-builder-template-builder-dart-templatefile)s are text files with that can contain:
 - [Markdown](https://www.markdownguide.org/cheat-sheet/) text
 - [Tag](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#lib-src-parser-tag-parser-dart-tag)s
@@ -71,7 +71,7 @@ Any [TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/
 
 Note that spaces are replaced with - in the file name, and vice versa for the title.
 
-All generated [WikiTemplateFactory]s are stored in the doc/<project name&gt;.wiki directory.
+All generated [WikiTemplateFactory]s are stored in the ../<project name&gt;.wiki directory (next to your project folder).
 This directory is a clone of the [GitHub wiki repository](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages#adding-or-editing-wiki-pages-locally).
 
 
