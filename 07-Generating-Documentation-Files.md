@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/07-Generating-Documentation-Files.mdt using the documentation_builder package on: 2022-02-24 12:50:02.935188.)
+[//]: # (This file was generated from: doc/template/07-Generating-Documentation-Files.mdt using the documentation_builder package on: 2022-02-24 15:48:15.464285.)
 <a id='lib-src-builder-documentation-builder-dart-documentationbuilder-run'></a>The [documentation_builder](https://pub.dev/packages/documentation_builder) uses several builders that are run with the [build_runner](https://pub.dev/packages/build_runner) package.
 
 The [build_runner] is started with the following command in the root of the project (ALT+F12 if you are using [Android Studio](https://developer.android.com/studio) or [Intellij](https://www.jetbrains.com/idea/)):\
@@ -17,7 +17,8 @@ You can therefore also create a tool folder in the root of your project and add 
 import 'package:documentation_builder/documentation_builder.dart';
 
 main() {
-  DocumentationBuilder().run();
+  // You could remove the publishWikiPagesOnGitHub parameter when not applicable
+  DocumentationBuilder().run(publishWikiPagesOnGitHub: true);
 }
 ```
 
