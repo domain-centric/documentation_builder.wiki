@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/04-Tags.mdt using the documentation_builder package on: 2022-02-25 12:13:06.472047.)
+[//]: # (This file was generated from: doc/template/04-Tags.mdt using the documentation_builder package on: 2022-02-25 12:15:20.701570.)
 <a id='lib-src-parser-tag-parser-dart-tag'></a>[Tag](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#lib-src-parser-tag-parser-dart-tag)s are specific texts in [Template]s that are replaced by the
  [DocumentationBuilder](https://github.com/domain-centric/documentation_builder/wiki/01-Documentation-Builder#lib-src-builder-documentation-builder-dart-documentationbuilder) with other information
  (e.g. by an imported Dart Documentation Comment) before the
@@ -7,30 +7,30 @@
 [Tag](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#lib-src-parser-tag-parser-dart-tag)s:
 - are surrounded by curly brackets: {}
 - start with a name: e.g.  {ImportFile&rcub;
-- may have [Attribute](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#tag-attributes)s after the name:
+- may have [Attribute](https://github.com/domain-centric/documentation_builder/wiki/05-Links#title-attribute)s after the name:
   e.g. {ImportFile path='OtherTemplateFile.mdt' title='## Other Template File'&rcub;
 
 
 <a id='tag-attributes'></a>
 ## Tag Attributes
-[Tag](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#lib-src-parser-tag-parser-dart-tag)s can contain [Attribute](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#tag-attributes)s. These contain additional information for the [Tag](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#lib-src-parser-tag-parser-dart-tag).
-[Attribute](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#tag-attributes)s can be mandatory or optional.
+[Tag](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#lib-src-parser-tag-parser-dart-tag)s can contain [Attribute](https://github.com/domain-centric/documentation_builder/wiki/05-Links#title-attribute)s. These contain additional information for the [Tag](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#lib-src-parser-tag-parser-dart-tag).
+[Attribute](https://github.com/domain-centric/documentation_builder/wiki/05-Links#title-attribute)s can be mandatory or optional.
 
 The following paragraphs describe common attributes:
 
 <a id='title-attribute'></a>
 ### Title Attribute
-You can specify a title with a [TitleAttribute](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#title-attribute).
-[TitleAttribute](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#title-attribute)s are often optional.
+You can specify a title with a [TitleAttribute](https://github.com/domain-centric/documentation_builder/wiki/05-Links#title-attribute).
+[TitleAttribute](https://github.com/domain-centric/documentation_builder/wiki/05-Links#title-attribute)s are often optional.
 
 You can precede the title with a number of hashes #: to indicate the title level, e.g.:
 - #=chapter
 - ##=paragraph
 - ###=sub paragraph
 
-[TitleAttribute](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#title-attribute) example: title='## My Title'
+[TitleAttribute](https://github.com/domain-centric/documentation_builder/wiki/05-Links#title-attribute) example: title='## My Title'
 
-A [TitleAttribute](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#title-attribute)s can be referenced in the documentation, e.g. with a [MarkdownFileLink](https://github.com/domain-centric/documentation_builder/wiki/05-Links#markdown-file-links) or [DartCodeLink](https://github.com/domain-centric/documentation_builder/wiki/05-Links#dart-code-links)
+A [TitleAttribute](https://github.com/domain-centric/documentation_builder/wiki/05-Links#title-attribute)s can be referenced in the documentation, e.g. with a [MarkdownFileLink](https://github.com/domain-centric/documentation_builder/wiki/05-Links#markdown-file-links) or [DartCodeLink](https://github.com/domain-centric/documentation_builder/wiki/05-Links#dart-code-links)
 
 
 <a id='project-file-path-attribute'></a>
@@ -118,7 +118,7 @@ The following paragraphs will explain the different tags:
 - Attributes:
   - path= (required) A [ProjectFilePath](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#project-file-path-attribute) to a file that needs to be imported.
     This may be any type of text file (e.g. .mdt file).
-  - title= (optional) See [TitleAttribute](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#title-attribute)
+  - title= (optional) See [TitleAttribute](https://github.com/domain-centric/documentation_builder/wiki/05-Links#title-attribute)
 
 
 <a id='import-code-tag'></a>
@@ -127,7 +127,7 @@ The following paragraphs will explain the different tags:
 - Imports a (none Dart) code file.
 - Attributes:
   - path= (required) A [ProjectFilePath](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#project-file-path-attribute) a file path that needs to be imported as a (none Dart) code example. See also [ImportDartCodeTag](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#import-dart-code-tag) to import Dart code
-  - title= (optional) See [TitleAttribute](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#title-attribute)
+  - title= (optional) See [TitleAttribute](https://github.com/domain-centric/documentation_builder/wiki/05-Links#title-attribute)
 
 
 <a id='import-dart-code-tag'></a>
@@ -136,7 +136,7 @@ The following paragraphs will explain the different tags:
 - Imports a (none Dart) code file.
 - Attributes:
   - path= (required) A [DartFilePath](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#dart-file-path-attribute) to be imported as a Dart code example. See also [ImportCodeTag](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#import-code-tag) to import none Dart code.
-  - title= (optional) See [TitleAttribute](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#title-attribute)
+  - title= (optional) See [TitleAttribute](https://github.com/domain-centric/documentation_builder/wiki/05-Links#title-attribute)
 
 
 <a id='import-dart-documentation-comments-tag'></a>
@@ -145,7 +145,7 @@ The following paragraphs will explain the different tags:
 - Imports Dart documentation comments from a library member of a dart file.
 - Attributes:
   - path= (required) A [DartCodePath](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#dart-code-path-attribute) to be imported Dart comments.
-  - title= (optional) See [TitleAttribute](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#title-attribute)
+  - title= (optional) See [TitleAttribute](https://github.com/domain-centric/documentation_builder/wiki/05-Links#title-attribute)
 
 
 <a id='table-of-contents-tag'></a>
@@ -153,7 +153,7 @@ The following paragraphs will explain the different tags:
 - **{TableOfContents title='## Table of contents example'&rcub;**
 - Creates a table of contents.
 - Attributes:
-  - title= (optional) See [TitleAttribute](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#title-attribute)
+  - title= (optional) See [TitleAttribute](https://github.com/domain-centric/documentation_builder/wiki/05-Links#title-attribute)
 
 
 <a id='mit-license-tag'></a>

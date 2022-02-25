@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/07-Generating.mdt using the documentation_builder package on: 2022-02-25 12:13:06.473092.)
+[//]: # (This file was generated from: doc/template/07-Generating.mdt using the documentation_builder package on: 2022-02-25 12:15:20.702567.)
 <a id='lib-src-builder-documentation-builder-dart-documentationbuilder-run'></a>The [documentation_builder](https://pub.dev/packages/documentation_builder) uses several builders that are run with the [build_runner](https://pub.dev/packages/build_runner) package.
 
 The [build_runner] is started with the following command in the root of the project (ALT+F12 if you are using [Android Studio](https://developer.android.com/studio) or [Intellij](https://www.jetbrains.com/idea/)):\
