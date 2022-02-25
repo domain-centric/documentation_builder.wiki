@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/04-Tags.mdt using the documentation_builder package on: 2022-02-25 12:56:16.377783.)
+[//]: # (This file was generated from: doc/template/04-Tags.mdt using the documentation_builder package on: 2022-02-25 13:00:46.122575.)
 <a id='lib-src-parser-tag-parser-dart-tag'></a>[Tag](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#lib-src-parser-tag-parser-dart-tag)s are specific texts in [Template]s that are replaced by the
  [DocumentationBuilder](https://github.com/domain-centric/documentation_builder/wiki/01-Documentation-Builder#lib-src-builder-documentation-builder-dart-documentationbuilder) with other information
  (e.g. by an imported Dart Documentation Comment) before the
