@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2022-02-25 10:18:31.814909.)
+[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2022-02-25 12:13:06.476037.)
 [![Pub Package](https://img.shields.io/pub/v/documentation_builder)](https://pub.dev/packages/documentation_builder)
 [![Code Repository](https://img.shields.io/badge/repository-git%20hub-informational)](https://github.com/domain-centric/documentation_builder)
 [![Github Wiki](https://img.shields.io/badge/documentation-wiki-informational)](https://github.com/domain-centric/documentation_builder/wiki)
@@ -20,6 +20,7 @@
 
 - [README template file](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#readme-template-file)
 - [CHANGELOG template file](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#changelog-template-file)
+- [LICENSE template file](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#license-template-file)
 - [Wiki template files](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#wiki-template-files)
 - [example template file](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#example-template-file)
 
@@ -37,6 +38,7 @@
     - [Import Dart Code Tag](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#import-dart-code-tag)
     - [Import Dart Documentation Comments Tag](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#import-dart-documentation-comments-tag)
     - [Table Of Contents Tag](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#table-of-contents-tag)
+    - [MIT License Tag](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#mit-license-tag)
 
 **[05 Links](https://github.com/domain-centric/documentation_builder/wiki/05-Links)**
 

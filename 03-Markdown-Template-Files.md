@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/03-Markdown-Template-Files.mdt using the documentation_builder package on: 2022-02-25 10:18:31.807970.)
+[//]: # (This file was generated from: doc/template/03-Markdown-Template-Files.mdt using the documentation_builder package on: 2022-02-25 12:13:06.473046.)
 <a id='lib-src-builder-template-builder-dart-templatefile'></a>[TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-src-builder-template-builder-dart-templatefile)s are text files with that can contain:
 - [Markdown](https://www.markdownguide.org/cheat-sheet/) text
 - [Tag](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#lib-src-parser-tag-parser-dart-tag)s
@@ -52,10 +52,27 @@ To support tools that parse CHANGELOG.md, use the following format:
 A CHANGELOG.mdt is a [TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-src-builder-template-builder-dart-templatefile) that is used by the [DocumentationBuilder](https://github.com/domain-centric/documentation_builder/wiki/01-Documentation-Builder#lib-src-builder-documentation-builder-dart-documentationbuilder)
 to create or override the CHANGELOG.md file in the root of your dart project.
 
-A CHANGELOG.mdt can use the [TODO CHANGELOG_TAG] which will generate the
+A CHANGELOG.mdt file can contain the [TODO CHANGELOG_TAG] which will generate the
 versions assuming you are using GitHub and mark very version as a milestone.
 The CHANGELOG.mdt file is stored in the doc/template folders in the root
 of the project
+
+
+<a id='license-template-file'></a>
+# LICENSE template file
+Public repositories on GitHub are often used to share open source software.
+For your repository to truly be open source, you'll need to license it so
+that others are free to use, change, and distribute the software.
+
+Public repositories on GitHub are often used to share open source software.
+For your repository to truly be open source, you'll need to license it so
+that others are free to use, change, and distribute the software.
+
+A LICENSE.mdt is a [TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-src-builder-template-builder-dart-templatefile) that is used by the [DocumentationBuilder](https://github.com/domain-centric/documentation_builder/wiki/01-Documentation-Builder#lib-src-builder-documentation-builder-dart-documentationbuilder)
+to create or override the LICENSE.md file in the root of your dart project.
+
+A LICENSE.mdt file can contain the [MitLicenseTag](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#mit-license-tag) which will generate
+a [MIT License](https://opensource.org/licenses/MIT) with up to date year.
 
 
 <a id='wiki-template-files'></a>
