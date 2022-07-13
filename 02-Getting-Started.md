@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/02-Getting-Started.mdt using the documentation_builder package on: 2022-07-13 12:00:50.000017.)
+[//]: # (This file was generated from: doc/template/02-Getting-Started.mdt using the documentation_builder package on: 2022-07-13 12:08:22.072017.)
 - Read the [Wiki documentation](https://github.com/domain-centric/documentation_builder/wiki)
 - [Install the documentation_builder package](https://pub.dev/packages/documentation_builder/install) in your project
 - Add a build.yaml file to the root of your project with the following lines (merge lines if build.yaml file already exists):
