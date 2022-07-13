@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2022-02-25 15:39:13.414192.)
+[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2022-07-13 11:50:15.498366.)
 [![Pub Package](https://img.shields.io/pub/v/documentation_builder)](https://pub.dev/packages/documentation_builder)
 [![Code Repository](https://img.shields.io/badge/repository-git%20hub-informational)](https://github.com/domain-centric/documentation_builder)
 [![Github Wiki](https://img.shields.io/badge/documentation-wiki-informational)](https://github.com/domain-centric/documentation_builder/wiki)
@@ -18,11 +18,6 @@
 
 **[03 Markdown Template Files](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files)**
 
-- [README template file](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#readme-template-file)
-- [CHANGELOG template file](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#changelog-template-file)
-- [LICENSE template file](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#license-template-file)
-- [Wiki template files](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#wiki-template-files)
-- [example template file](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#example-template-file)
 
 **[04 Tags](https://github.com/domain-centric/documentation_builder/wiki/04-Tags)**
 
