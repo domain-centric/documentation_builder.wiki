@@ -1,7 +1,7 @@
-[//]: # (This file was generated from: doc/template/05-Links.mdt using the documentation_builder package on: 2022-07-13 13:42:42.668951.)
+[//]: # (This file was generated from: doc/template/05-Links.mdt using the documentation_builder package on: 2022-07-13 13:47:16.056577.)
 <a id='lib-src-parser-link-parser-dart-link'></a>You can refer to other parts of the documentation using [Link](https://github.com/domain-centric/documentation_builder/wiki/05-Links#lib-src-parser-link-parser-dart-link)s.
 [Link](https://github.com/domain-centric/documentation_builder/wiki/05-Links#lib-src-parser-link-parser-dart-link)s:
-- are references between square brackets [] in [TemplateFile]s, e.g.: [MyClass&rsqb;
+- are references between square brackets [] in [TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-src-builder-documentation-model-builder-dart-templatefile)s, e.g.: [MyClass&rsqb;
 - can have optional or required attributes, e.g.: [MyClass title='Link to my class'&rsqb;
 
 The [DocumentationBuilder](https://github.com/domain-centric/documentation_builder/wiki/01-Documentation-Builder#lib-src-builder-documentation-builder-dart-documentationbuilder) will try to convert these to hyperlinks that point to an existing http uri.
@@ -106,9 +106,9 @@ You can use the optional title attribute, e.g.:
 
 <a id='markdown-file-links'></a>
 ### Markdown file links
-A [MarkdownFileLink](https://github.com/domain-centric/documentation_builder/wiki/05-Links#markdown-file-links) links point to an other [GeneratedFile].
+A [MarkdownFileLink](https://github.com/domain-centric/documentation_builder/wiki/05-Links#markdown-file-links) links point to an other [GeneratedFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-src-builder-documentation-model-builder-dart-generatedfile).
 
-The [DocumentationBuilder](https://github.com/domain-centric/documentation_builder/wiki/01-Documentation-Builder#lib-src-builder-documentation-builder-dart-documentationbuilder) will try to find this [GeneratedFile] and
+The [DocumentationBuilder](https://github.com/domain-centric/documentation_builder/wiki/01-Documentation-Builder#lib-src-builder-documentation-builder-dart-documentationbuilder) will try to find this [GeneratedFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-src-builder-documentation-model-builder-dart-generatedfile) and
 replace the link to a hyperlink with an absolute Url.
 
 You can use :

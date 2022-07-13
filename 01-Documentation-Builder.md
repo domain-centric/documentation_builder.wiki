@@ -1,13 +1,13 @@
-[//]: # (This file was generated from: doc/template/01-Documentation-Builder.mdt using the documentation_builder package on: 2022-07-13 13:42:42.659177.)
+[//]: # (This file was generated from: doc/template/01-Documentation-Builder.mdt using the documentation_builder package on: 2022-07-13 13:47:16.045626.)
 <a id='lib-src-builder-documentation-builder-dart-documentationbuilder'></a>Generates markdown documentation files from markdown template files.
 This can be useful when you write documentation for a
 [Dart](https://dart.dev/) or [Flutter](https://flutter.dev/) project
 and want to reuse/import Dart code or Dart documentation comments.
 
 It can generate the following files:
-- [ReadMeFile]
-- [ChangeLogFile]
-- [ExampleFile]
+- [ReadMeFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#readme-template-file)
+- [ChangeLogFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#changelog-template-file)
+- [ExampleFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#example-template-file)
 - GitHub [WikiTemplateFile]s
 
 [documentation_builder](https://pub.dev/packages/documentation_builder) is not intended to generate API documentation.

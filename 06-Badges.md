@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/06-Badges.mdt using the documentation_builder package on: 2022-07-13 13:42:42.668951.)
+[//]: # (This file was generated from: doc/template/06-Badges.mdt using the documentation_builder package on: 2022-07-13 13:47:16.055647.)
 <a id='lib-src-parser-badge-parser-dart-badge'></a>[Badge](https://github.com/domain-centric/documentation_builder/wiki/06-Badges#lib-src-parser-badge-parser-dart-badge)s are images with text that inform the user on the technology used in a project and other relevant information such as links to
 - code repository
 - project licence
@@ -6,7 +6,7 @@
 - application stores
 - ect...
 
-There are different types of badges. [Badge](https://github.com/domain-centric/documentation_builder/wiki/06-Badges#lib-src-parser-badge-parser-dart-badge)s in [TemplateFile]s :
+There are different types of badges. [Badge](https://github.com/domain-centric/documentation_builder/wiki/06-Badges#lib-src-parser-badge-parser-dart-badge)s in [TemplateFile](https://github.com/domain-centric/documentation_builder/wiki/03-Markdown-Template-Files#lib-src-builder-documentation-model-builder-dart-templatefile)s :
 - are surrounded by square brackets: []
 - start with a ! and a name: e.g.  [!CustomBadge &rsqb;
 - may have [Attribute](https://github.com/domain-centric/documentation_builder/wiki/04-Tags#tag-attributes)s after the name
