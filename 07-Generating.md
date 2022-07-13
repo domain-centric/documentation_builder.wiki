@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/07-Generating.mdt using the documentation_builder package on: 2022-07-13 13:00:48.097667.)
+[//]: # (This file was generated from: doc/template/07-Generating.mdt using the documentation_builder package on: 2022-07-13 13:39:26.629135.)
 <a id='lib-src-builder-documentation-builder-dart-documentationbuilder-run'></a>The [documentation_builder](https://pub.dev/packages/documentation_builder) uses several builders that are run with
 the [build_runner](https://pub.dev/packages/build_runner) package.
 
