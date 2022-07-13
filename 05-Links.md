@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/05-Links.mdt using the documentation_builder package on: 2022-07-13 11:54:10.636560.)
+[//]: # (This file was generated from: doc/template/05-Links.mdt using the documentation_builder package on: 2022-07-13 12:00:50.002993.)
 <a id='lib-src-parser-link-parser-dart-link'></a>You can refer to other parts of the documentation using [Link](https://github.com/domain-centric/documentation_builder/wiki/05-Links#lib-src-parser-link-parser-dart-link)s.
 [Link](https://github.com/domain-centric/documentation_builder/wiki/05-Links#lib-src-parser-link-parser-dart-link)s:
 - are references between square brackets [] in [TemplateFile]s, e.g.: [MyClass&rsqb;
