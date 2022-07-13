@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/03-Markdown-Template-Files.mdt using the documentation_builder package on: 2022-07-13 13:39:26.626142.)
+[//]: # (This file was generated from: doc/template/03-Markdown-Template-Files.mdt using the documentation_builder package on: 2022-07-13 13:42:42.667982.)
 {ImportDartDoc path='lib/src/builder/template_builder.dart|TemplateFile'}
 
 {ImportDartDoc path='lib/src/builder/template_builder.dart|MarkdownTemplateFile'}
