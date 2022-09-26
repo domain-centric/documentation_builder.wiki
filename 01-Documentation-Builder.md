@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/01-Documentation-Builder.mdt using the documentation_builder package on: 2022-09-26 19:23:54.931898.)
+[//]: # (This file was generated from: doc/template/01-Documentation-Builder.mdt using the documentation_builder package on: 2022-09-26 19:27:37.313001.)
 ![](https://github.com/domain-centric/documentation_builder/wiki/documentation_builder.jpeg)
 
 <a id='lib-src-builder-documentation-builder-dart-documentationbuilder'></a>Generates markdown documentation files from markdown template files.
