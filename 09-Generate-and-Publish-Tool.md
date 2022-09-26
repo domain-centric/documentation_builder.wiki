@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/09-Generate-and-Publish-Tool.mdt using the documentation_builder package on: 2022-09-26 19:10:37.333992.)
+[//]: # (This file was generated from: doc/template/09-Generate-and-Publish-Tool.mdt using the documentation_builder package on: 2022-09-26 19:19:00.610180.)
 You can [generate](https://github.com/domain-centric/documentation_builder/wiki/07-Generating) and [publish](https://github.com/domain-centric/documentation_builder/wiki/08-Publishing) the documentation
 files by typing several commands in the command line, but this is cumbersome.
 
